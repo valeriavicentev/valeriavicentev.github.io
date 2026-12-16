@@ -153,8 +153,7 @@
         const items = INV.filter((i) => i.axis === a.id && (fmt === "all" || i.formats.includes(fmt)));
         if (!items.length) return "";
         return `<section class="axis" id="${esc(a.id)}">
-          <div class="axis-head"><h2 class="h2">${esc(a.title)}</h2>
-            <div><p class="body-l">${esc(a.blurb)}</p><p class="count">${String(items.length).padStart(2, "0")} investigations</p></div></div>
+          <div class="axis-head"><h2 class="h2">${esc(a.title)}</h2></div>
           <div class="cards">${items.map(card).join("")}</div></section>`;
       }).join("") || `<p class="body-l" style="padding-block:48px">No investigations in this format yet.</p>`;
     }
