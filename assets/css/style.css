@@ -336,3 +336,8 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .carousel-caption { margin: 0; font-size: 15px; line-height: 1.45; min-height: 1.45em; }
 .carousel-caption .credit { font-size: 12px; text-transform: uppercase; }
 @media (max-width: 560px) { .carousel-dots { display: none; } }
+
+/* Print pages and documents: show the whole page, not a crop */
+.frame.contain { background: var(--paper); outline: 1px solid var(--rule); outline-offset: -1px; }
+.frame.contain img { object-fit: contain; filter: none; }
+.frame.contain::after { display: none; }

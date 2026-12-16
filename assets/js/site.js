@@ -61,14 +61,14 @@
   /* Photo carousel for case files: inv.gallery = [{ src, caption, credit }] */
   function gallery(inv) {
     const g = inv.gallery || [];
-    if (g.length < 2) return `${frame(inv.image, inv.title)}
+    if (g.length < 2) return `${frame(inv.image, inv.title, inv.imageFit || "")}
           ${inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}`;
     const pad = (n) => String(n).padStart(2, "0");
     return `<div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Photos: ${esc(inv.title)}">
       <div class="carousel-track" tabindex="0">
         ${g.map((p, k) => `<figure class="carousel-slide" aria-roledescription="slide" aria-label="${k + 1} of ${g.length}"
             data-caption="${esc(p.caption || "")}" data-credit="${esc(p.credit || inv.imageCredit || "")}">
-          <div class="frame"><img src="${esc(p.src)}" alt="${esc(p.caption || inv.title)}" ${k ? 'loading="lazy"' : ""}></div></figure>`).join("")}
+          <div class="frame ${esc(p.fit || "")}"><img src="${esc(p.src)}" alt="${esc(p.caption || inv.title)}" ${k ? 'loading="lazy"' : ""}></div></figure>`).join("")}
       </div>
       <div class="carousel-bar">
         <span class="mono carousel-count"><b>01</b> / ${pad(g.length)}</span>
@@ -120,7 +120,7 @@
 
   function card(inv) {
     return `<a class="card${inv.placeholder ? " is-placeholder" : ""}" href="case.html?id=${encodeURIComponent(inv.id)}">
-      ${frame(inv.image, inv.title)}
+      ${frame(inv.image, inv.title, inv.imageFit || "")}
       <div class="card-meta"><span>${esc(inv.outlet)} · ${esc(inv.year)}</span><span>${esc(axisTitle(inv.axis))}</span></div>
       <h3 class="card-title">${inv.placeholder ? '<span class="tag-todo">To be added</span> ' : ""}<span class="hl">${esc(inv.title)}</span></h3>
       <p class="card-dek">${esc(inv.dek)}</p>

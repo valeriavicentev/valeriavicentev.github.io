@@ -229,16 +229,16 @@ window.INVESTIGATIONS = [
     year: 2025,
     formats: ["text", "data"],
     role: "Reporter · Geospatial analysis",
-    image: "assets/img/contra-map.jpg",
-    imageCredit: "Map published in Hildebrandt en sus trece. The yellow area is the planned expansion of the Madre de Dios Territorial Reserve.",
+    image: "assets/img/contra-spread.jpg",
+    imageFit: "contain",
+    imageCredit: "Print edition: Hildebrandt en sus trece, 12 Sep 2025, pp. 4–5",
+    gallery: [
+      { src: "assets/img/contra-spread.jpg", fit: "contain", caption: "The investigation as published in print.", credit: "Hildebrandt en sus trece, 12 Sep 2025, pp. 4–5" },
+      { src: "assets/img/contra-map.jpg", caption: "The planned expansion of the Madre de Dios Territorial Reserve (in yellow) overlaps 14 timber concessions, one of them held by Maderacre.", credit: "Map: Hildebrandt en sus trece" },
+    ],
     links: [
       { label: "Read the print edition (PDF)", type: "pdf", url: "assets/docs/contra-el-ambiente.pdf" },
     ],
-    print: {
-      image: "assets/img/contra-spread.jpg",
-      pdf: "assets/docs/contra-el-ambiente.pdf",
-      caption: "Hildebrandt en sus trece · 12 Sep 2025 · pp. 4–5 · Open PDF",
-    },
     caseFile: {
       question:
         "Who profits from the media campaign against the expansion of a reserve for Indigenous peoples in isolation?",
