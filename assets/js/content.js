@@ -124,7 +124,7 @@ window.INVESTIGATIONS = [
     image: "assets/img/morococha.jpg",
     imageCredit: "Photo: Alessandra Rozas",
     gallery: [
-      { src: "assets/img/morococha.jpg", caption: "", credit: "Photo: Alessandra Rozas" },
+      { src: "assets/img/morococha.jpg", caption: "Yolit Alejo looks out over the open pit of the Toromocho mining project, in Morococha.", credit: "Photo: Alessandra Rozas" },
       { src: "assets/img/morococha-elvis.jpg", caption: "Elvis Atachahua in Junín, in September.", credit: "Photo: Alessandra Rozas" },
       { src: "assets/img/morococha-plaza.jpg", caption: "The main square of Nueva Morococha, in Junín.", credit: "Photo: Alessandra Rozas" },
       { src: "assets/img/morococha-mine.jpg", caption: "The Toromocho mining project area, on September 19.", credit: "Photo: Alessandra Rozas" },
