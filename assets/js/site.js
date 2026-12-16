@@ -62,7 +62,8 @@
   function gallery(inv) {
     const g = inv.gallery || [];
     if (g.length < 2) return `${frame(inv.image, inv.title, inv.imageFit || "")}
-          ${inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}`;
+          ${inv.imageCaption ? `<p class="carousel-caption"><span class="cap">${esc(inv.imageCaption)}</span> <span class="mono muted credit">${esc(inv.imageCredit || "")}</span></p>`
+            : inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}`;
     const pad = (n) => String(n).padStart(2, "0");
     return `<div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Photos: ${esc(inv.title)}">
       <div class="carousel-track" tabindex="0">
