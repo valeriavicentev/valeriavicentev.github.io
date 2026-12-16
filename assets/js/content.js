@@ -162,6 +162,7 @@ window.INVESTIGATIONS = [
       { src: "assets/img/andean-soils-2.jpg", caption: "Farmer and community leader María Rodríguez walks with her mule after gathering firewood.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/andean-soils-3.jpg", caption: "María shows the reddish water that runs down the mountains into the rivers of Áncash, one of the consequences of melting glaciers.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/andean-soils-4.jpg", caption: "María Rodríguez Macedo with her family, in front of her home in the Cordillera Blanca community.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/andean-soils-5.jpg", caption: "Detail of a stream of the Río Negro, polluted with acidic water.", credit: "Photo: Luis Javier Maguiña" },
     ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2024-10-12/la-lucha-de-los-campesinos-peruanos-para-sanar-sus-tierras-enfermas-por-el-cambio-climatico.html" },
