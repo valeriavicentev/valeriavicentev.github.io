@@ -59,7 +59,7 @@
     [...g.children].forEach((c, k) => c.style.setProperty("--d", `${(k % 3) * 90}ms`)));
 
   /* Images open from a smaller window and settle */
-  document.querySelectorAll(".frame:not(.empty), .video .poster").forEach((f) => f.classList.add("reveal-img"));
+  document.querySelectorAll(".frame:not(.empty):not(.carousel .frame), .video .poster, .carousel-track").forEach((f) => f.classList.add("reveal-img"));
 
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {

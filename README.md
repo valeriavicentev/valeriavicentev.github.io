@@ -15,3 +15,14 @@ Type: Inter Tight (display/body, tight tracking), Newsreader italic (questions, 
 
 ## Publish
 Settings → Pages → Source: *Deploy from a branch* → `main` / root.
+
+## Photo carousel in a case file
+
+Add a `gallery` list to any investigation in `assets/js/content.js`. With two or more photos the case file shows a swipeable carousel; without it, the single `image` is shown.
+
+```js
+gallery: [
+  { src: "assets/img/huaylillas.jpg", caption: "Short caption.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+  { src: "assets/img/huaylillas-2.jpg", caption: "Another caption." },
+],
+```

@@ -58,6 +58,66 @@
     src ? `<div class="frame ${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></div>`
         : `<div class="frame empty ${cls}"><span>Photo to be added</span></div>`;
 
+  /* Photo carousel for case files: inv.gallery = [{ src, caption, credit }] */
+  function gallery(inv) {
+    const g = inv.gallery || [];
+    if (g.length < 2) return `${frame(inv.image, inv.title)}
+          ${inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}`;
+    const pad = (n) => String(n).padStart(2, "0");
+    return `<div class="carousel" data-carousel aria-roledescription="carousel" aria-label="Photos: ${esc(inv.title)}">
+      <div class="carousel-track" tabindex="0">
+        ${g.map((p, k) => `<figure class="carousel-slide" aria-roledescription="slide" aria-label="${k + 1} of ${g.length}"
+            data-caption="${esc(p.caption || "")}" data-credit="${esc(p.credit || inv.imageCredit || "")}">
+          <div class="frame"><img src="${esc(p.src)}" alt="${esc(p.caption || inv.title)}" ${k ? 'loading="lazy"' : ""}></div></figure>`).join("")}
+      </div>
+      <div class="carousel-bar">
+        <span class="mono carousel-count"><b>01</b> / ${pad(g.length)}</span>
+        <div class="carousel-dots">${g.map((_, k) => `<button type="button" aria-label="Go to photo ${k + 1}"${k ? "" : ' aria-current="true"'}></button>`).join("")}</div>
+        <div class="carousel-nav">
+          <button type="button" class="prev" aria-label="Previous photo">←</button>
+          <button type="button" class="next" aria-label="Next photo">→</button>
+        </div>
+      </div>
+      <p class="carousel-caption"><span class="cap"></span> <span class="mono muted credit"></span></p>
+    </div>`;
+  }
+  function initCarousels() {
+    document.querySelectorAll("[data-carousel]").forEach((c) => {
+      const track = c.querySelector(".carousel-track");
+      const slides = [...c.querySelectorAll(".carousel-slide")];
+      const dots = [...c.querySelectorAll(".carousel-dots button")];
+      const count = c.querySelector(".carousel-count b");
+      const cap = c.querySelector(".cap"), credit = c.querySelector(".credit");
+      let i = 0;
+      const show = (k) => {
+        i = k;
+        count.textContent = String(k + 1).padStart(2, "0");
+        dots.forEach((d, n) => d.toggleAttribute("aria-current", n === k));
+        cap.textContent = slides[k].dataset.caption;
+        credit.textContent = slides[k].dataset.credit;
+        c.querySelector(".prev").disabled = k === 0;
+        c.querySelector(".next").disabled = k === slides.length - 1;
+      };
+      const go = (k) => {
+        k = Math.max(0, Math.min(slides.length - 1, k));
+        track.scrollTo({ left: slides[k].offsetLeft - track.offsetLeft, behavior: "smooth" });
+      };
+      c.querySelector(".prev").addEventListener("click", () => go(i - 1));
+      c.querySelector(".next").addEventListener("click", () => go(i + 1));
+      dots.forEach((d, n) => d.addEventListener("click", () => go(n)));
+      track.addEventListener("keydown", (e) => {
+        if (e.key === "ArrowRight") { e.preventDefault(); go(i + 1); }
+        if (e.key === "ArrowLeft") { e.preventDefault(); go(i - 1); }
+      });
+      let t;
+      track.addEventListener("scroll", () => {
+        clearTimeout(t);
+        t = setTimeout(() => show(Math.round(track.scrollLeft / track.clientWidth)), 60);
+      }, { passive: true });
+      show(0);
+    });
+  }
+
   function card(inv) {
     return `<a class="card${inv.placeholder ? " is-placeholder" : ""}" href="case.html?id=${encodeURIComponent(inv.id)}">
       ${frame(inv.image, inv.title)}
@@ -122,8 +182,7 @@
           ${chips(inv.formats)}
         </div>
         <div style="display:grid;gap:16px">
-          ${frame(inv.image, inv.title)}
-          ${inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}
+          ${gallery(inv)}
           <dl class="dossier">
             <div class="dossier-head"><span>Case file</span><span>${esc(inv.id)}</span></div>
             <div class="dossier-row"><dt>Outlet</dt><dd>${esc(inv.outlet)}</dd></div>
@@ -231,4 +290,5 @@
 
   chrome();
   ({ home, investigations, case: caseFile, data, audiovisual, about, work }[page] || (() => {}))();
+  initCarousels();
 })();

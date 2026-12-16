@@ -314,3 +314,24 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .nav a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; }
 .nav a:hover { background-size: 100% 1px; }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
+
+/* ---------- Photo carousel ---------- */
+.carousel { display: grid; gap: 12px; min-width: 0; }
+.carousel-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; overscroll-behavior-x: contain; outline: none; }
+.carousel-track::-webkit-scrollbar { display: none; }
+.carousel-track:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+.carousel-slide { flex: 0 0 100%; margin: 0; scroll-snap-align: start; }
+.carousel-slide .frame img { transform: none !important; }
+.carousel-bar { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.carousel-count { font-size: 12px; letter-spacing: .02em; min-width: 64px; }
+.carousel-count b { font-weight: 400; background: var(--mint); padding: 1px 4px; }
+.carousel-dots { display: flex; gap: 6px; flex-wrap: wrap; justify-content: center; }
+.carousel-dots button { width: 22px; height: 3px; padding: 0; border: 0; background: var(--rule); cursor: pointer; transition: background .25s, width .25s; }
+.carousel-dots button[aria-current] { background: var(--ink); width: 34px; }
+.carousel-nav { display: flex; gap: 8px; }
+.carousel-nav button { width: 42px; height: 42px; border-radius: 50%; border: 1px solid var(--ink); background: var(--paper); color: var(--ink); font-size: 18px; line-height: 1; cursor: pointer; transition: background .2s; }
+.carousel-nav button:hover:not(:disabled) { background: var(--mint); }
+.carousel-nav button:disabled { opacity: .3; cursor: default; }
+.carousel-caption { margin: 0; font-size: 15px; line-height: 1.45; min-height: 1.45em; }
+.carousel-caption .credit { font-size: 12px; text-transform: uppercase; }
+@media (max-width: 560px) { .carousel-dots { display: none; } }
