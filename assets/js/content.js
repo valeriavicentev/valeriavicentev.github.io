@@ -134,7 +134,7 @@ window.INVESTIGATIONS = [
     year: 2024,
     formats: ["text", "photo"],
     role: "Reporter",
-    image: "", // TODO: add a photo by Luis Javier Maguiña
+    image: "assets/img/andean-soils.jpg",
     imageCredit: "Photo: Luis Javier Maguiña",
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2024-10-12/la-lucha-de-los-campesinos-peruanos-para-sanar-sus-tierras-enfermas-por-el-cambio-climatico.html" },
