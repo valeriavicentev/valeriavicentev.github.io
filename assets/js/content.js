@@ -157,6 +157,10 @@ window.INVESTIGATIONS = [
     image: "assets/img/andean-soils.jpg",
     imageCaption: "María Rodríguez Macedo sits in the sun by a branch of the Río Negro, in the Cordillera Blanca community, Peru.",
     imageCredit: "Photo: Luis Javier Maguiña",
+    gallery: [
+      { src: "assets/img/andean-soils.jpg", caption: "María Rodríguez Macedo sits in the sun by a branch of the Río Negro, in the Cordillera Blanca community, Peru.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/andean-soils-2.jpg", caption: "Farmer and community leader María Rodríguez walks with her mule after gathering firewood.", credit: "Photo: Luis Javier Maguiña" },
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2024-10-12/la-lucha-de-los-campesinos-peruanos-para-sanar-sus-tierras-enfermas-por-el-cambio-climatico.html" },
     ],
