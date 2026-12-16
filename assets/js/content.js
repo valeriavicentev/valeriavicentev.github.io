@@ -19,10 +19,10 @@ window.SITE = {
   location: "Lima, Peru",
   // Value proposition (one or two lines)
   tagline:
-    "I investigate how mining, organized crime and power shape lives in Peru — and turn the data into stories people feel.",
+    "Freelance journalist. I investigate socio-environmental conflicts, extractive industries, organized crime and politics in Peru and Latin America.",
   // Short description under the tagline
   intro:
-    "I report on socio-environmental conflicts, extractive industries, organized crime and politics from inside the country. I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them.",
+    "I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them. I believe in journalism and communication as tools to make complex realities visible and to shape public debate.",
   email: "valeria.vicentevasquez@gmail.com",
   cv: "", // e.g. "assets/cv-valeria-vicente.pdf"
   socials: [
