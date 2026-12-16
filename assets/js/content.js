@@ -84,6 +84,13 @@ window.INVESTIGATIONS = [
       { src: "assets/img/huaylillas-20.jpg", caption: "Farming is the community’s main livelihood, now threatened by the expansion of mining in the region.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
       { src: "assets/img/huaylillas-34.jpg", caption: "Some of the plants the women find in their territory are sold in Huamachuco, a town near the conservation area.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
     ],
+    excerptLang: "es",
+    excerpt: [
+      "Yolanda Polo Campo recorre el páramo con facilidad. En este ecosistema de alta montaña, ubicado a más de 4200 metros sobre el nivel del mar, en la Sierra Norte de Perú, camina con rapidez mientras observa la tierra. Puede reconocer las hojas de una planta desde el primer vistazo, aún cuando se encuentran a varios metros de distancia. “Este es el chinchango (clinopodium nubigenum)”, dice sin dudar la agricultora quechua de 46 años. “Cuando lo preparamos en una infusión, podemos tomarlo y nos quita el dolor de los cólicos menstruales”, agrega.",
+      "Desde niña, ha observado cómo su madre utiliza las plantas para aliviar los males del cuerpo. Juntas recorrieron las montañas que rodean al pico Huaylillas, un área de más de 17 000 hectáreas ubicada entre las provincias de Sánchez de Carrión y Santiago de Chuco, en el departamento de La Libertad. Ella le enseñó para qué sirve cada hoja, flor, rama y raíz que allí crece.",
+      "En 2018, la zona fue declarada por el gobierno regional como sitio prioritario para la conservación de la diversidad biológica y patrimonio cultural, gracias a su riqueza hídrica, de flora y fauna. Pero Yolanda Polo teme que ahora todos los cerros, lagunas, ríos y campos de cultivo que conoce desaparezcan, ya que gran parte del territorio ha sido concesionado para la minería.",
+      "En el subsuelo del Huaylillas, el Instituto Minero y Metalúrgico del Perú (INGEMMET) y el Gobierno Regional de La Libertad han otorgado al menos 71 concesiones que se encuentran vigentes. Según un análisis de los datos del Sistema de Información Geológico y Catastral Minero del Perú —realizado para este reportaje— los derechos mineros fueron entregados a 59 empresas y 12 personas naturales, y se superponen en más de 16 800 hectáreas con el área destinada para la conservación, es decir, cerca del 98 % de ese territorio. La zona colinda, además, con los dos grandes proyectos mineros de la región y los socavones -accesos subterráneos o túneles- ilegales también han proliferado en las zonas más altas de las montañas.",
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://es.mongabay.com/2026/12/mujeres-campesinas-peru-crean-herbolario-proteger-plantas-medicinales-amenazadas-mineria/" },
       { label: "Watch the video", type: "video", url: "https://www.youtube.com/watch?v=HrT0cvfi95k" },
@@ -224,6 +231,13 @@ window.INVESTIGATIONS = [
     role: "Reporter", // TODO: confirm your role
     image: "assets/img/oxi-cartel.jpg",
     imageCredit: "Cover: El Foco",
+    excerptLang: "es",
+    excerpt: [
+      "Un contrato de 8.4 millones de soles para arreglar una avenida en Cusco terminó en manos de un consorcio conformado por empresas fantasma y un integrante de uno de los más grandes cárteles de droga de Sudamérica. La historia empieza en mayo de este año, cuando la Municipalidad Distrital de San Jerónimo, en Cusco, decidió usar el mecanismo de Obras por Impuestos (OXI) para arreglar las pistas y veredas de la avenida Los Rosales.",
+      "El único postor fue el «Consorcio Conservador Los Rosales», conformado por Hastara Bank SA, un supuesto banco brasileño, y Corporación Sudameris SA. El contrato se firmó el último 18 de junio.",
+      "Corporación Sudameris es administrada, desde septiembre de 2024, por el ciudadano colombiano Tulio Pérez Arizabaleta. La hoja de vida de Pérez sí que asusta.",
+      "En 2010, Pérez Arizabaleta fue condenado en Estados Unidos por integrar el Cártel del Norte del Valle. Entre 1980 y 2008, el cártel fue una de las mafias colombianas de narcotráfico más grandes de América Latina y una de las principales exportadoras de cocaína hacia Estados Unidos.",
+    ],
     links: [
       { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2026/08/reportajes/miembro-del-cartel-del-norte-del-valle-gana-proyecto-de-s-8-4-millones/" },
     ],
@@ -266,6 +280,13 @@ window.INVESTIGATIONS = [
       { src: "assets/img/contra-spread.jpg", fit: "contain", caption: "The investigation as published in print.", credit: "Hildebrandt en sus trece, 12 Sep 2025, pp. 4–5" },
       { src: "assets/img/contra-map.jpg", caption: "The planned expansion of the Madre de Dios Territorial Reserve (in yellow) overlaps 14 timber concessions, one of them held by Maderacre.", credit: "Map: Hildebrandt en sus trece" },
     ],
+    excerptLang: "es",
+    excerpt: [
+      "Erasmo Wong, acusado por los delitos de lavado de activos y organización criminal y próximo a ir a juicio oral, es un empresario todoterreno. Además de los restaurantes, malls, negocios azucareros y el canal Willax, también es dueño de Maderera Río Acre SAC (Maderacre). La firma se dedica a la extracción de madera de copaiba, guariuba y otras ocho especies en Madre de Dios.",
+      "Maderacre administra 334,250 hectáreas de bosques y, según la Asociación de Exportadores (ADEX), es la cuarta mayor exportadora de madera del Perú. En los últimos cinco años, Maderacre ha enviado madera al exterior por un valor de USD 22.9 millones, según la plataforma de inteligencia comercial “Veritrade”.",
+      "Wong es dueño de Maderacre desde el 2011, cuando se la compró a José Luis Canchaya Toledo. En ese entonces, el capital social de la compañía era de S/ 42,747. Con Wong a la cabeza, el capital de Maderacre subió a S/ 24 millones. Actualmente Erasmo Wong es el apoderado legal de la empresa y su hijo, Erasmo Wong Kongfook, el gerente general.",
+      "En el 2022 Maderacre adquirió 49,556 hectáreas de bosques que pertenecían a una concesión de la empresa Maderera Río de Javeryra SAC, compañía del ciudadano chino Ji Wu Xiaodong, quien actualmente está con prisión domiciliaria. La Fiscalía Anticorrupción de Madre de Dios investiga a Ji Wu Xiaodong como parte de la organización criminal “Los hostiles de la Amazonía”, dedicada al tráfico y blanqueo de madera.",
+    ],
     links: [
       { label: "Read the print edition (PDF)", type: "pdf", url: "assets/docs/contra-el-ambiente.pdf" },
     ],
@@ -307,6 +328,13 @@ window.INVESTIGATIONS = [
     role: "Co-reporter · Data analysis",
     image: "assets/img/oxi.jpg",
     imageCredit: "Cover: El Foco",
+    excerptLang: "es",
+    excerpt: [
+      "En su último mensaje a la nación, la presidenta Dina Boluarte dijo con bombos y platillos que durante su gobierno se entregaron S/ 6270 millones bajo la modalidad de Obras por Impuestos (OXI). Boluarte no precisó que, del monto que anunció, S/ 2198 millones fueron entregados a 93 empresas cascarón que se adjudicaron 130 proyectos OXI a nivel nacional.",
+      "Las afortunadas empresas no registran trabajadores en planilla, están ubicadas en departamentos o tiendas que venden chips de celulares o, sencillamente, en direcciones que no existen. Para ganar los proyectos OXI, las empresas inyectaron miles de millones de soles de capital gracias a “bonos de reconstrucción” que en páginas web como Mercado Libre se venden a S/ 150.",
+      "El mecanismo de obras por impuestos, llamadas popularmente OXI, fue creado en 2008 por el gobierno de Alan García para acelerar el desarrollo de infraestructuras en el país. Una empresa hace una obra de OXI a cambio de recibir un certificado con el monto invertido para descontarlo de su impuesto a la renta.",
+      "El mecanismo marchaba bien hasta finales de 2022, cuando el actual Congreso modificó once artículos de la Ley OXI. Se extendió la cartera de proyectos a inversiones en seguridad, defensa y gestión de contingencias, y se autorizó además que los certificados de inversión OXI puedan venderse a otras empresas.",
+    ],
     links: [
       { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2025/10/especiales/gobierno-de-dina-boluarte-entrego-s-2198-millones-en-proyectos-oxi-a-empresas-cascaron/" },
     ],
@@ -351,6 +379,13 @@ window.INVESTIGATIONS = [
     imageCredit: "Cover: El Foco",
     funding:
       "Funded by the European Union through the project “Juntando fuerzas y voces por la defensa de las libertades fundamentales y la democracia plena para América Latina”.",
+    excerptLang: "es",
+    excerpt: [
+      "“DONDE ESTÁN LAS ONGS VIVIDORAS EXTREMISTAS QUE VIVEN EL CUENTO DE LA CONSERVACIÓN SI ELLOS MISMOS HAN INCENDIADO LA AMAZONÍA (sic)”, exclama, casi como un grito, una publicación en Facebook de la Coordinadora por el Desarrollo Sostenible de Loreto (CDSL) del último 27 de septiembre.",
+      "Pero cuando le pedimos a Christian Pinasco Montenegro, empresario y líder de la CDSL, que indique los nombres de las organizaciones que causaron los recientes incendios forestales en la selva peruana, evadió la respuesta. “Es tarea suya”, dijo.",
+      "La CDSL es un colectivo de Iquitos, capital de la región Loreto, que suele mantener discursos radicales y acusatorios en sus redes sociales. En los últimos tres años, han dedicado casi un centenar de publicaciones en Facebook y X, y organizado foros con empresarios, congresistas y políticos para “promover” el desarrollo económico.",
+      "La agenda de la CDSL es una sola: negar la presencia de los Pueblos Indígenas en Aislamiento y Contacto Inicial (PIACI) en Loreto, difamar a las organizaciones indígenas, debilitar el movimiento ambientalista local y promover las actividades extractivas en la región. Todo eso con la ayuda de una maquinaria mediática de desinformación.",
+    ],
     links: [
       { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2024/11/especiales/el-cartel-de-la-desinformacion-en-loreto/" },
       { label: "Watch the mini-documentary", type: "video", url: "https://www.youtube.com/watch?v=BumQ2GY4AQA" },
@@ -394,6 +429,13 @@ window.INVESTIGATIONS = [
     imageCredit: "Design: Fabiola Granda / El Foco",
     funding:
       "Produced within the Specialization Course in Journalism and Politics (PUCP, International IDEA and Fundación Gustavo Mohme Llona).",
+    excerptLang: "es",
+    excerpt: [
+      "Cada semana de representación se ha convertido en un festín para los congresistas de Lima. Algunos las ven como una oportunidad para hacer turismo, visitar ferias o hacer campaña en contra del cambio constitucional. EL FOCO revisó los 291 informes presentados por los 33 parlamentarios de la capital y encontró que más de uno registra controversiales actividades financiadas con dinero de todos los peruanos.",
+      "Entre septiembre de 2021 y agosto de 2022 se han realizado diez semanas de representación. Según la Cartilla de Información Administrativa del Congreso, cada parlamentario recibe mensualmente S/ 2 800 para costear sus actividades durante la semana de representación. Este monto es abonado en las cuentas bancarias de cada congresista para que “se acerquen, durante cinco días, a la ciudadanía y organizaciones sociales para conocer sus necesidades”.",
+      "Hasta la fecha se ha desembolsado S/ 1.1 millones para financiar los gastos de los 33 congresistas que pertenecen a Lima Metropolitana. Es decir, cada parlamentario ya ha recibido S/ 33 600, monto equivalente a casi 32 sueldos mínimos. Pese a la suma, los parlamentarios no están obligados a rendir cuentas sobre cómo y en qué gastaron el dinero. A lo que sí están obligados es a presentar un informe sobre las actividades que realizaron.",
+      "¿Quiénes son los congresistas que aprovecharon la semana de representación para hacer turismo fuera de la capital? El primer nombre que aparece es Kira Alcarraz, congresista que llegó al Legislativo por Somos Perú pero hoy está en la bancada de Integridad y Desarrollo, quien entre el 19 y 20 de mayo de este año visitó destinos turísticos en Arequipa e hizo la Ruta del Sillar.",
+    ],
     links: [
       { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2022/10/politica/semana-sin-fiscalizacion/" },
     ],
@@ -509,8 +551,12 @@ window.AUDIOVISUAL = [
 window.ABOUT = {
   portrait: "", // e.g. "assets/img/portrait.jpg"
   bio: [
-    "I'm a Peruvian investigative journalist. I cover socio-environmental conflicts, extractive industries, organized crime and politics. I specialize in storytelling, data analysis and programming.",
-    "My work has been published in El País América, the weekly Hildebrandt en sus trece, Mongabay Latam, the daily La República and El Foco. I believe in journalism as a tool to explain complex problems and to shape public debate.",
+    "I'm a journalist based in Perú. I cover socio-environmental conflicts, extractive industries, organized crime and politics. I specialize in storytelling, data analysis and programming.",
+    "My work has been published in El País América, Hildebrandt en sus trece, Mongabay Latam, La República and El Foco. I believe in journalism as a tool to explain complex issues.",
+  ],
+  bioEs: [
+    "Periodista. Cubro conflictos socioambientales, industrias extractivas, crimen organizado y cuestiones políticas. Me especializo en storytelling, análisis de datos y programación.",
+    "Mi trabajo ha sido publicado en El País América, el semanario Hildebrandt en sus trece, Mongabay Latam, el diario La República y el portal digital El Foco. Creo en el periodismo como una herramienta para explicar problemas complejos e incidir en el debate público.",
   ],
   focus: [
     "Socio-environmental conflicts",

@@ -194,10 +194,8 @@
           ${gallery(inv)}
         </div>
       </div>
-      ${c.question ? `<div class="case-body"><h3>Question</h3><p class="case-question">${esc(c.question)}</p></div>` : ""}
-      <div class="case-body"><h3>Method</h3>${list(c.method)}</div>
-      <div class="case-body"><h3>Tools</h3>${c.tools && c.tools.length ? `<div class="tool-list">${c.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : `<p class="muted">To be added.</p>`}</div>
-      <div class="case-body"><h3>Findings</h3>${list(c.findings)}</div>
+      ${inv.excerpt && inv.excerpt.length ? `<div class="case-body"><h3>From the story</h3><div class="excerpt" lang="${esc(inv.excerptLang || "es")}">${inv.excerpt.map((x) => `<p>${esc(x)}</p>`).join("")}${inv.links && inv.links[0] ? `<a class="arrow-link" href="${esc(inv.links[0].url)}" target="_blank" rel="noopener">${(inv.excerptLang || "es") === "es" ? "Seguir leyendo en" : "Keep reading at"} ${esc(inv.outlet.replace(/ \(print\)$/, ""))}</a>` : ""}</div></div>` : ""}
+      ${c.method && c.method.length ? `<div class="case-body"><h3>Method</h3>${list(c.method)}</div>` : ""}
       ${c.team && c.team.length ? `<div class="case-body"><h3>Team</h3><div class="credits" style="max-width:640px"><ul>${c.team.map((t) => `<li><span>${esc(t.name)}</span><span>${esc(t.role)}</span></li>`).join("")}</ul></div></div>` : ""}
       ${inv.print ? `<div class="case-body"><h3>Print edition</h3><a class="print" href="${esc(inv.print.pdf)}" target="_blank" rel="noopener"><img src="${esc(inv.print.image)}" alt="Printed pages of ${esc(inv.title)}" loading="lazy"><span class="mono">${esc(inv.print.caption)} ↗</span></a></div>` : ""}
       <div class="case-body"><h3>Published</h3>${inv.links && inv.links.length ? `<div class="products">${inv.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"><span class="mono muted">${esc(l.type || "link")}</span><span>${esc(l.label)}</span></a>`).join("")}</div>` : `<p class="muted">Links to be added.</p>`}</div>
@@ -269,7 +267,16 @@
   function about() {
     const A = window.ABOUT;
     $("#about-photo").innerHTML = frame(A.portrait, S.name, "tall");
-    $("#about-bio").innerHTML = A.bio.map((p) => `<p>${esc(p)}</p>`).join("");
+    const bioBox = $("#about-bio");
+    const renderBio = (lang) => {
+      const paras = lang === "es" && A.bioEs ? A.bioEs : A.bio;
+      bioBox.innerHTML = `${A.bioEs ? `<div class="lang-toggle" role="group" aria-label="Language">
+          <button type="button" data-lang="en" aria-pressed="${lang === "en"}">EN</button>
+          <button type="button" data-lang="es" aria-pressed="${lang === "es"}">ES</button></div>` : ""}
+        <div class="bio-text" lang="${lang}">${paras.map((p) => `<p>${esc(p)}</p>`).join("")}</div>`;
+      bioBox.querySelectorAll(".lang-toggle button").forEach((b) => b.addEventListener("click", () => renderBio(b.dataset.lang)));
+    };
+    renderBio("en");
     const ul = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
     const tl = (arr) => arr.length ? `<ul class="timeline">${arr.map((x) => `<li><span>${esc(x.year)}</span><span>${esc(x.text)}</span></li>`).join("")}</ul>` : `<p class="muted">To be added.</p>`;
     $("#about-lists").innerHTML = `

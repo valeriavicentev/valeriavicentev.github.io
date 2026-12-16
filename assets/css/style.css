@@ -346,3 +346,14 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .published-line { margin: 0; font-size: 15px; color: var(--stone); }
 .published-line strong { color: var(--ink); font-weight: 500; }
 .funding-line { margin: -12px 0 0; font-size: 12px; line-height: 1.5; max-width: 52ch; }
+
+/* Story excerpt in its original language */
+.excerpt { max-width: 68ch; display: grid; gap: 18px; }
+.excerpt p { margin: 0; font-family: var(--f-serif); font-size: clamp(18px, 1.5vw, 21px); line-height: 1.6; }
+.excerpt p:first-child::first-letter { font-family: var(--f-head); float: left; font-size: 3.4em; line-height: .82; padding: .06em .08em 0 0; }
+.excerpt .arrow-link { justify-self: start; margin-top: 6px; }
+/* Bio language toggle */
+.lang-toggle { display: inline-flex; border: 1px solid var(--ink); border-radius: 999px; overflow: hidden; margin-bottom: 20px; }
+.lang-toggle button { font-family: var(--f-mono); font-size: 12px; padding: 6px 14px; border: 0; background: var(--paper); color: var(--ink); cursor: pointer; }
+.lang-toggle button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.lang-toggle button:hover:not([aria-pressed="true"]) { background: var(--mint); }
