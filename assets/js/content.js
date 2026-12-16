@@ -114,9 +114,8 @@ window.INVESTIGATIONS = [
     axis: "extractivism",
     featured: true,
     title: "Morococha: a ghost town, or the cost of the energy transition in Peru",
-    // TODO: confirm the dek against the published piece
     dek:
-      "The old mining town of Morococha was emptied to make way for Toromocho, Chinalco's copper mine. What is left of it shows who pays for the minerals of the energy transition.",
+      "A copper open-pit mine in the Junín region relocated more than 5,000 residents in 2012 to expand its operations. But in the new town, too, lead and arsenic have been found at concentrations above permitted levels.",
     outlet: "El País — América Futura",
     year: 2026,
     formats: ["text", "photo"],
@@ -147,9 +146,8 @@ window.INVESTIGATIONS = [
     id: "andean-soils",
     axis: "extractivism",
     title: "The fight of Peruvian farmers to heal lands sickened by climate change",
-    // TODO: confirm the dek against the published piece
     dek:
-      "In the Peruvian Andes, farming communities are restoring soils worn out by drought, frost and erratic rains to keep feeding themselves.",
+      "In the Cordillera Blanca of the Andes, a community combines ancestral and scientific knowledge to face the environmental and health problems caused by melting glaciers.",
     outlet: "El País — América Futura",
     year: 2024,
     formats: ["text", "photo"],
@@ -180,9 +178,8 @@ window.INVESTIGATIONS = [
     id: "awajun-potters",
     axis: "organized-crime",
     title: "The Awajún potters resisting illegal mining in the Peruvian Amazon",
-    // TODO: confirm the dek against the published piece
     dek:
-      "As illegal gold mining spreads along the rivers of Amazonas, Awajún women keep their pottery — and their claim to the territory — alive.",
+      "A group of Indigenous mothers and girls confront the advance of illegal mining through pottery. It is the way they have found to preserve their culture.",
     outlet: "El País — América Futura",
     year: 2025,
     formats: ["text", "photo"],
