@@ -7,7 +7,7 @@ Everything you see on the site lives in **`assets/js/content.js`**:
 
 | Name | Hex | Use |
 |---|---|---|
-| White smoke | `#F5F5F5` | Background |
+| White | `#FFFFFF` | Background |
 | Violet ink | `#1D1029` | Text, lines, footer |
 | Dusk | `#5E566B` | Secondary text |
 | Violet | `#570F8D` | Accent: links, active states |

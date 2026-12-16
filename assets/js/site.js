@@ -42,7 +42,7 @@
       <div class="footer-top">
         <p class="lede">Have a story that needs digging? Let's talk.</p>
         <div class="footer-links">
-          <a href="mailto:${esc(S.email)}">${esc(S.email)}</a>
+          <a class="email" href="mailto:${esc(S.email)}">${esc(S.email)}</a>
           ${S.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}
         </div>
       </div>
@@ -62,7 +62,7 @@
     return `<a class="card${inv.placeholder ? " is-placeholder" : ""}" href="case.html?id=${encodeURIComponent(inv.id)}">
       ${frame(inv.image, inv.title)}
       <div class="card-meta"><span>${esc(inv.outlet)} · ${esc(inv.year)}</span><span>${esc(axisTitle(inv.axis))}</span></div>
-      <h3 class="card-title">${inv.placeholder ? '<span class="tag-todo">To be added</span> ' : ""}${esc(inv.title)}</h3>
+      <h3 class="card-title">${inv.placeholder ? '<span class="tag-todo">To be added</span> ' : ""}<span class="hl">${esc(inv.title)}</span></h3>
       <p class="card-dek">${esc(inv.dek)}</p>
       ${chips(inv.formats)}
       <div class="card-role"><span class="muted">Role</span><span>${esc(inv.role)}</span></div>
