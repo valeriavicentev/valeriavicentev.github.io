@@ -250,7 +250,7 @@ window.INVESTIGATIONS = [
   },
   {
     id: "contra-el-ambiente",
-    axis: "organized-crime",
+    axis: "power",
     title: "Against the environment: the timber business behind Willax's campaign",
     dek:
       "For a year and a half, the TV channel Willax attacked environmental groups, Indigenous leaders and the regional government of Madre de Dios. Behind the campaign: the timber business of its owner, Erasmo Wong.",
