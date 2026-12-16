@@ -188,7 +188,11 @@ window.INVESTIGATIONS = [
     formats: ["text", "photo"],
     role: "Reporter",
     image: "assets/img/awajun.jpg",
+    imageCaption: "Maribel Chuin Tentes in the Awajún community of San Antonio.",
     imageCredit: "Photo: Luis Javier Maguiña",
+    gallery: [
+      { src: "assets/img/awajun.jpg", caption: "Maribel Chuin Tentes in the Awajún community of San Antonio.", credit: "Photo: Luis Javier Maguiña" },
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
     ],
