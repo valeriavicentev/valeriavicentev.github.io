@@ -72,6 +72,17 @@ window.INVESTIGATIONS = [
     role: "Reporter · Data analysis", // TODO: confirm your role
     image: "assets/img/huaylillas.jpg",
     imageCredit: "Photo: Alessandra Rozas / Mongabay Latam",
+    gallery: [
+      { src: "assets/img/huaylillas.jpg", caption: "", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-3.jpg", caption: "Women farmers from the Juan Velasco Alvarado community walked the surrounding mountains to write their herbarium.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-8.jpg", caption: "A group of women farmers looks out over the Huaylillas páramo, the conservation area where they live.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-11.jpg", caption: "At least 27 lagoons and other water bodies inside the conservation site supply the province of Sánchez Carrión.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-16.jpg", caption: "Margarita and Elva Polo review their record of medicinal plants and herbs. Together with other women they counted 76 species.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-18.jpg", caption: "The women of Juan Velasco Alvarado have preserved and passed down knowledge of medicinal plants for generations.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-archive.jpg", caption: "From the family archive of Margarita Polo: Margarita with her son, her sister and her mother.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-20.jpg", caption: "Farming is the community’s main livelihood, now threatened by the expansion of mining in the region.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+      { src: "assets/img/huaylillas-34.jpg", caption: "Some of the plants the women find in their territory are sold in Huamachuco, a town near the conservation area.", credit: "Photo: Alessandra Rozas / Mongabay Latam" },
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://es.mongabay.com/2026/12/mujeres-campesinas-peru-crean-herbolario-proteger-plantas-medicinales-amenazadas-mineria/" },
       { label: "Watch the video", type: "video", url: "https://www.youtube.com/watch?v=HrT0cvfi95k" },
@@ -168,6 +179,43 @@ window.INVESTIGATIONS = [
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
         { name: "Luis Javier Maguiña", role: "Photography" },
+      ],
+    },
+  },
+  {
+    id: "cartel-oxi-cusco",
+    axis: "organized-crime",
+    featured: true,
+    title: "A member of the North Valley Cartel wins an S/ 8.4 million Works-for-Taxes project",
+    dek:
+      "A road project in San Jerónimo, Cusco, went to a consortium that includes Corporación Sudameris, managed by Colombian Tulio Pérez Arizabaleta, convicted in the United States in 2010 for belonging to the North Valley Cartel.",
+    outlet: "El Foco",
+    year: 2026,
+    formats: ["text", "data"],
+    role: "Reporter", // TODO: confirm your role
+    image: "assets/img/oxi-cartel.jpg",
+    imageCredit: "Cover: El Foco",
+    links: [
+      { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2026/08/reportajes/miembro-del-cartel-del-norte-del-valle-gana-proyecto-de-s-8-4-millones/" },
+    ],
+    caseFile: {
+      question:
+        "Who is behind the only company that bid for a municipal Works-for-Taxes project in Cusco?",
+      method: [
+        "Review of the award record of the San Jerónimo municipality and the consortium that won it.",
+        "Court documents from the U.S. Southern District of Florida and a complaint from Colombian prosecutors.",
+        "Tax records (SUNAT), public registries and migration records of the companies and their managers.",
+        "Visits to the companies' registered addresses and requests for comment to Pérez and ProInversión.",
+      ],
+      tools: ["U.S. court records", "SUNAT records", "Public registries (SUNARP)", "Field verification"],
+      findings: [
+        "The S/ 8.4 million project had a single bidder: the Los Rosales consortium of Hastara Bank and Corporación Sudameris.",
+        "Sudameris reports three workers and a coworking address where staff did not recognize the company; Hastara Bank reports none.",
+        "Pérez has managed Sudameris since September 2024 and entered Peru seven times.",
+        "During the investigation, the municipality annulled the contract.",
+      ],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting" }, // TODO: confirm credits
       ],
     },
   },

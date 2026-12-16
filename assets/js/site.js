@@ -136,7 +136,7 @@
     $("#hero-intro").textContent = S.intro;
     $("#hero-meta").innerHTML = [S.role, S.location, AX.map((a) => a.title).join(" / ")].map((t) => `<span class="mono">${esc(t)}</span>`).join("");
     $("#published").innerHTML = `<span class="mono muted">Published in</span>` + S.publishedIn.map((p) => `<strong>${esc(p)}</strong>`).join("");
-    const feat = INV.filter((i) => i.featured).slice(0, 3);
+    const feat = INV.filter((i) => i.featured).slice(0, 4);
     $("#featured").innerHTML = feat.map(card).join("");
   }
 
