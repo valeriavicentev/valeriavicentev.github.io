@@ -193,6 +193,7 @@ window.INVESTIGATIONS = [
     gallery: [
       { src: "assets/img/awajun.jpg", caption: "Maribel Chuin Tentes in the Awajún community of San Antonio.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/awajun-2.jpg", caption: "Mother potters of Cocoashi, an Awajún community in the Peruvian Amazon.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/awajun-3.jpg", caption: "Julia Apikai Kunchikuo, one of the most experienced master potters in her community.", credit: "Photo: Luis Javier Maguiña" },
     ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
