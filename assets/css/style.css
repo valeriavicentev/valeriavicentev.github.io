@@ -14,7 +14,7 @@
   --frame: #2a1838;      /* Photo placeholder */
   --f-display: "Inter Tight", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --f-serif: "Newsreader", Georgia, "Times New Roman", serif;
-  --f-head: "Prata", "Newsreader", Georgia, "Times New Roman", serif;
+  --f-head: "Instrument Serif", "Newsreader", Georgia, "Times New Roman", serif;
   --f-mono: "IBM Plex Mono", ui-monospace, Menlo, monospace;
   --track-tight: -0.045em;
   --margin-w: 132px;
@@ -63,7 +63,7 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ore); outline-o
 /* ---------- Header ---------- */
 .site-header { position: sticky; top: 0; z-index: 4; background: var(--paper); border-bottom: 1px solid var(--rule); }
 .site-header .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-block: 18px; }
-.wordmark { font-family: var(--f-head); font-weight: 400; font-size: 20px; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
+.wordmark { font-family: var(--f-head); font-weight: 400; font-size: 24px; letter-spacing: -0.01em; text-decoration: none; white-space: nowrap; }
 .nav { display: flex; flex-wrap: wrap; gap: 4px 22px; font-size: 15px; }
 .nav a { text-decoration: none; display: inline-flex; gap: 6px; align-items: center; color: var(--stone); }
 .nav a:hover { color: var(--ink); }
@@ -75,10 +75,10 @@ a:focus-visible, button:focus-visible { outline: 2px solid var(--ore); outline-o
 .eyebrow { font-size: 15px; display: inline-flex; gap: 10px; align-items: center; text-transform: uppercase; letter-spacing: -0.01em; }
 .eyebrow::before { content: "→"; color: var(--signal); }
 .display {
-  font-family: var(--f-head); font-weight: 400; letter-spacing: -0.025em; line-height: 1; margin: 0;
+  font-family: var(--f-head); font-weight: 400; letter-spacing: -0.02em; line-height: .95; margin: 0;
   font-size: clamp(48px, 9vw, 132px); text-wrap: balance;
 }
-.h2 { font-family: var(--f-head); font-weight: 400; letter-spacing: -0.02em; line-height: 1.06; font-size: clamp(34px, 5vw, 64px); margin: 0; text-wrap: balance; }
+.h2 { font-family: var(--f-head); font-weight: 400; letter-spacing: -0.015em; line-height: 1; font-size: clamp(40px, 6vw, 80px); margin: 0; text-wrap: balance; }
 .h3 { font-weight: 500; letter-spacing: -0.03em; line-height: 1.08; font-size: clamp(22px, 2.2vw, 28px); margin: 0; text-wrap: balance; }
 .lede { font-size: clamp(22px, 2.4vw, 32px); line-height: 1.12; letter-spacing: -0.03em; margin: 0; max-width: 30ch; text-wrap: balance; }
 .body-l { font-size: 19px; color: var(--stone); max-width: 58ch; margin: 0; }
@@ -94,7 +94,7 @@ mark { background: var(--lime); color: #1d1029; padding: 0 0.12em; border-radius
 
 /* Home hero */
 .hero { padding-block: clamp(40px, 7vw, 104px) clamp(48px, 7vw, 96px); display: grid; gap: clamp(28px, 4vw, 48px); border-bottom: 1px solid var(--ink); }
-.hero .display { font-size: clamp(52px, 10vw, 156px); }
+.hero .display { font-size: clamp(64px, 12vw, 190px); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 32px clamp(32px, 5vw, 80px); align-items: start; }
 .hero-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; padding-top: 20px; border-top: 1px solid var(--rule); }
 .published { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 22px; padding-block: 22px; border-bottom: 1px solid var(--rule); }
@@ -139,7 +139,6 @@ mark { background: var(--lime); color: #1d1029; padding: 0 0.12em; border-radius
 .axis-head .count { font-family: var(--f-mono); font-size: 12px; color: var(--stone); }
 .cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: 40px 28px; }
 .card { display: grid; gap: 14px; align-content: start; text-decoration: none; color: inherit; min-width: 0; }
-.card:hover .frame img { transform: scale(1.03); }
 .card:hover .card-title { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 4px; }
 .card-meta { display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap; font-family: var(--f-mono); font-size: 11.5px; text-transform: uppercase; color: var(--stone); }
 .card-title { font-size: 23px; font-weight: 500; letter-spacing: -0.03em; line-height: 1.12; margin: 0; text-wrap: balance; }
@@ -293,10 +292,6 @@ mark { background: var(--lime); color: #1d1029; padding: 0 0.12em; border-radius
 .footer-links a.email { font-size: min(30px, 5.2cqi); white-space: nowrap; gap: 12px; }
 
 /* ---------- Motion ---------- */
-.cursor-label { position: fixed; left: 0; top: 0; z-index: 60; pointer-events: none;
-  width: 92px; height: 92px; border-radius: 50%; display: grid; place-items: center;
-  background: var(--signal); color: var(--ink); font-family: var(--f-mono); font-size: 12px; text-transform: uppercase;
-  transform: translate(-200px, -200px) scale(0); transition: none; mix-blend-mode: normal; }
 .published.has-marquee { flex-wrap: nowrap; overflow: hidden; gap: 22px; }
 .published .mono { flex: none; }
 .marquee { overflow: hidden; flex: 1; mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent); }
@@ -324,12 +319,10 @@ mark { background: var(--lime); color: #1d1029; padding: 0 0.12em; border-radius
 .js-anim .reveal-img { clip-path: inset(10% 8% 10% 8%); transition: clip-path 1.2s cubic-bezier(.16,.84,.24,1); }
 .js-anim .reveal-img img { transform: scale(1.18); transition: transform 1.6s cubic-bezier(.16,.84,.24,1); }
 .js-anim .reveal-img.in { clip-path: inset(0); }
-.js-anim .reveal-img.in img { transform: translate(var(--px, 0px), var(--py, 0px)) scale(1.04); transition: transform .9s cubic-bezier(.16,.84,.24,1); }
-.js-anim .card:hover .reveal-img.in img, .js-anim .data-card:hover .reveal-img.in img { transform: translate(var(--px, 0px), var(--py, 0px)) scale(1.09); }
+.js-anim .reveal-img.in img { transform: none; }
 .card-title .hl { background: linear-gradient(var(--lime), var(--lime)) 0 94% / 0 0.34em no-repeat; -webkit-box-decoration-break: clone; box-decoration-break: clone; transition: background-size .6s cubic-bezier(.16,.84,.24,1); }
 .card:hover .card-title { text-decoration: none; }
 .card:hover .card-title .hl { background-size: 100% 0.34em; }
 .nav a { background: linear-gradient(currentColor, currentColor) 0 100% / 0 1px no-repeat; transition: background-size .35s; }
 .nav a:hover { background-size: 100% 1px; }
-@media (hover: none) { .cursor-label { display: none; } }
 @media (prefers-reduced-motion: reduce) { .marquee-track { animation: none; } }
