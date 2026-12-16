@@ -158,7 +158,7 @@ window.INVESTIGATIONS = [
     year: 2025,
     formats: ["text", "photo"],
     role: "Reporter",
-    image: "", // TODO: add a photo by Luis Javier Maguiña
+    image: "assets/img/awajun.jpg",
     imageCredit: "Photo: Luis Javier Maguiña",
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
