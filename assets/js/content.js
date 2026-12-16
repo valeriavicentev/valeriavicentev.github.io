@@ -102,6 +102,7 @@ window.INVESTIGATIONS = [
   {
     id: "morococha",
     axis: "extractivism",
+    featured: true,
     title: "Morococha: a ghost town, or the cost of the energy transition in Peru",
     // TODO: confirm the dek against the published piece
     dek:
@@ -262,7 +263,6 @@ window.INVESTIGATIONS = [
   {
     id: "loreto-disinformation",
     axis: "power",
-    featured: true,
     title: "The disinformation cartel in Loreto",
     dek:
       "Public officials, local media and oil and construction businessmen built a fake-news machine in the Amazon to deny the existence of isolated Indigenous peoples, smear Indigenous organizations and push extractive projects.",
