@@ -138,7 +138,6 @@
       <div class="case-body"><h3>Method</h3>${list(c.method)}</div>
       <div class="case-body"><h3>Tools</h3>${c.tools && c.tools.length ? `<div class="tool-list">${c.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : `<p class="muted">To be added.</p>`}</div>
       <div class="case-body"><h3>Findings</h3>${list(c.findings)}</div>
-      <div class="case-body"><h3>Impact</h3>${list(c.impact)}</div>
       ${c.team && c.team.length ? `<div class="case-body"><h3>Team</h3><div class="credits" style="max-width:640px"><ul>${c.team.map((t) => `<li><span>${esc(t.name)}</span><span>${esc(t.role)}</span></li>`).join("")}</ul></div></div>` : ""}
       ${inv.print ? `<div class="case-body"><h3>Print edition</h3><a class="print" href="${esc(inv.print.pdf)}" target="_blank" rel="noopener"><img src="${esc(inv.print.image)}" alt="Printed pages of ${esc(inv.title)}" loading="lazy"><span class="mono">${esc(inv.print.caption)} ↗</span></a></div>` : ""}
       <div class="case-body"><h3>Published</h3>${inv.links && inv.links.length ? `<div class="products">${inv.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"><span class="mono muted">${esc(l.type || "link")}</span><span>${esc(l.label)}</span></a>`).join("")}</div>` : `<p class="muted">Links to be added.</p>`}</div>

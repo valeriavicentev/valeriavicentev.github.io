@@ -92,7 +92,6 @@ window.INVESTIGATIONS = [
         "27 lagoons, at least 5 rivers and 18 streams (≈56 km) feed the province's water supply.",
         "The National Water Authority has not yet delimited the headwaters inside the site.",
       ],
-      impact: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
         { name: "Alessandra Rozas", role: "Photography, video" },
@@ -117,7 +116,7 @@ window.INVESTIGATIONS = [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2026-09-14/morococha-un-pueblo-fantasma-o-el-costo-de-la-transicion-energetica-en-peru.html" },
     ],
     caseFile: {
-      question: "", method: [], tools: [], findings: [], impact: [],
+      question: "", method: [], tools: [], findings: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
         { name: "Alessandra Rozas", role: "Photography" },
@@ -141,7 +140,7 @@ window.INVESTIGATIONS = [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2024-10-12/la-lucha-de-los-campesinos-peruanos-para-sanar-sus-tierras-enfermas-por-el-cambio-climatico.html" },
     ],
     caseFile: {
-      question: "", method: [], tools: [], findings: [], impact: [],
+      question: "", method: [], tools: [], findings: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
         { name: "Luis Javier Maguiña", role: "Photography" },
@@ -165,7 +164,7 @@ window.INVESTIGATIONS = [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
     ],
     caseFile: {
-      question: "", method: [], tools: [], findings: [], impact: [],
+      question: "", method: [], tools: [], findings: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
         { name: "Luis Javier Maguiña", role: "Photography" },
@@ -210,7 +209,6 @@ window.INVESTIGATIONS = [
         "In 2022 it bought 49,556 ha inside the area planned for the reserve, from a company whose owner is investigated for timber laundering.",
         "Willax's “Contra Corriente” aired 11 reports against environmental NGOs and Indigenous organizations.",
       ],
-      impact: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, geospatial analysis, writing" },
         { name: "César Zamalloa", role: "Photography" },
@@ -249,7 +247,6 @@ window.INVESTIGATIONS = [
         "Only 2 of the 130 projects signed under Boluarte have been completed.",
         "Ica concentrated S/ 939 million in 16 projects.",
       ],
-      impact: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
         { name: "Fabricio Cabrera Budén", role: "Reporting" },
@@ -293,7 +290,6 @@ window.INVESTIGATIONS = [
         "Between Nov 2022 and Mar 2024 the group issued 17 statements denying isolated peoples in Loreto.",
         "Serfor data contradicts the claim that NGOs caused the fires: 98% were caused by human activity for farming.",
       ],
-      impact: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Editor" },
         { name: "Gabriela Medrano", role: "Reporter" },
@@ -332,7 +328,6 @@ window.INVESTIGATIONS = [
         "Some trips were tourism, including visits to Arequipa museums and Machu Picchu.",
         "Fujimorismo reported 73 activities; fewer than a third were in person.",
       ],
-      impact: [],
       team: [
         { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
         { name: "Ghiomara Rafaele", role: "Reporting" },
