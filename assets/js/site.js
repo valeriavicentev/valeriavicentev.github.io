@@ -1,0 +1,235 @@
+/* Shared layout + page renderers. Content lives in content.js. */
+(function () {
+  const S = window.SITE, AX = window.AXES, INV = window.INVESTIGATIONS;
+  const $ = (s, r = document) => r.querySelector(s);
+  const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const page = document.body.dataset.page;
+
+  const NAV = [
+    ["index.html", "Home", "home"],
+    ["investigations.html", "Investigations", "investigations"],
+    ["data.html", "Data & Code", "data"],
+    ["audiovisual.html", "Audiovisual", "audiovisual"],
+    ["about.html", "About", "about"],
+    ["work-with-me.html", "Work with me", "work"],
+  ];
+
+  /* ---------- Chrome ---------- */
+  function chrome() {
+    const current = page === "case" ? "investigations" : page;
+    const header = document.createElement("header");
+    header.className = "site-header";
+    header.innerHTML = `<div class="wrap">
+      <a class="wordmark" href="index.html">${esc(S.name)}</a>
+      <button class="menu-btn" id="menu-btn" aria-expanded="false" aria-controls="nav">Menu</button>
+      <nav class="nav" id="nav" aria-label="Main">
+        ${NAV.map(([h, l, k]) => `<a href="${h}"${k === current ? ' aria-current="page"' : ""}>${l}</a>`).join("")}
+      </nav></div>`;
+    document.querySelector(".page").prepend(header);
+    $("#menu-btn").addEventListener("click", (e) => {
+      const n = $("#nav"); const open = n.classList.toggle("open");
+      e.currentTarget.setAttribute("aria-expanded", open);
+    });
+
+    const rail = document.createElement("aside");
+    rail.className = "margin-rail"; rail.setAttribute("aria-hidden", "true");
+    rail.innerHTML = `<span>${esc(S.name)}</span><span>${esc(S.role)}</span><span>${esc(S.location)} | ${new Date().getFullYear()}</span>`;
+    document.body.append(rail);
+
+    const footer = document.createElement("footer");
+    footer.className = "site-footer";
+    footer.innerHTML = `<div class="wrap">
+      <div class="footer-top">
+        <p class="lede">Have a story that needs digging? Let's talk.</p>
+        <div class="footer-links">
+          <a href="mailto:${esc(S.email)}">${esc(S.email)}</a>
+          ${S.socials.map((s) => `<a href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("")}
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© ${new Date().getFullYear()} ${esc(S.name)}</span><span>${esc(S.role)} · ${esc(S.location)}</span></div>
+    </div>`;
+    $(".page").append(footer);
+  }
+
+  /* ---------- Pieces ---------- */
+  const axisTitle = (id) => (AX.find((a) => a.id === id) || {}).title || "";
+  const chips = (fs = []) => `<div class="chips">${fs.map((f) => `<span class="chip f-${esc(f)}">${esc(f)}</span>`).join("")}</div>`;
+  const frame = (src, alt, cls = "") =>
+    src ? `<div class="frame ${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></div>`
+        : `<div class="frame empty ${cls}"><span>Photo to be added</span></div>`;
+
+  function card(inv) {
+    return `<a class="card${inv.placeholder ? " is-placeholder" : ""}" href="case.html?id=${encodeURIComponent(inv.id)}">
+      ${frame(inv.image, inv.title)}
+      <div class="card-meta"><span>${esc(inv.outlet)} · ${esc(inv.year)}</span><span>${esc(axisTitle(inv.axis))}</span></div>
+      <h3 class="card-title">${inv.placeholder ? '<span class="tag-todo">To be added</span> ' : ""}${esc(inv.title)}</h3>
+      <p class="card-dek">${esc(inv.dek)}</p>
+      ${chips(inv.formats)}
+      <div class="card-role"><span class="muted">Role</span><span>${esc(inv.role)}</span></div>
+    </a>`;
+  }
+
+  /* ---------- Home ---------- */
+  function home() {
+    $("#hero-name").textContent = S.name;
+    $("#hero-tagline").textContent = S.tagline;
+    $("#hero-intro").textContent = S.intro;
+    $("#hero-meta").innerHTML = [S.role, S.location, AX.map((a) => a.title).join(" / ")].map((t) => `<span class="mono">${esc(t)}</span>`).join("");
+    $("#published").innerHTML = `<span class="mono muted">Published in</span>` + S.publishedIn.map((p) => `<strong>${esc(p)}</strong>`).join("");
+    const feat = INV.filter((i) => i.featured).slice(0, 3);
+    $("#featured").innerHTML = feat.map(card).join("");
+  }
+
+  /* ---------- Investigations ---------- */
+  function investigations() {
+    const wrap = $("#axes"); const bar = $("#filters");
+    const formats = [...new Set(INV.flatMap((i) => i.formats))];
+    let fmt = "all";
+    bar.innerHTML = `<span class="label">Format</span>` +
+      ["all", ...formats].map((f) => `<button type="button" data-f="${esc(f)}" aria-pressed="${f === "all"}">${f === "all" ? "All" : esc(f[0].toUpperCase() + f.slice(1))}</button>`).join("");
+    function render() {
+      wrap.innerHTML = AX.map((a) => {
+        const items = INV.filter((i) => i.axis === a.id && (fmt === "all" || i.formats.includes(fmt)));
+        if (!items.length) return "";
+        return `<section class="axis" id="${esc(a.id)}">
+          <div class="axis-head"><h2 class="h2">${esc(a.title)}</h2>
+            <div><p class="body-l">${esc(a.blurb)}</p><p class="count">${String(items.length).padStart(2, "0")} investigations</p></div></div>
+          <div class="cards">${items.map(card).join("")}</div></section>`;
+      }).join("") || `<p class="body-l" style="padding-block:48px">No investigations in this format yet.</p>`;
+    }
+    bar.addEventListener("click", (e) => {
+      const b = e.target.closest("button"); if (!b) return;
+      fmt = b.dataset.f; bar.querySelectorAll("button").forEach((x) => x.setAttribute("aria-pressed", x === b));
+      render();
+    });
+    render();
+  }
+
+  /* ---------- Case file ---------- */
+  function caseFile() {
+    const id = new URLSearchParams(location.search).get("id");
+    const inv = INV.find((i) => i.id === id) || INV[0];
+    document.title = `${inv.title} — ${S.name}`;
+    const c = inv.caseFile || {};
+    const list = (arr) => arr && arr.length ? `<ol class="case-list">${arr.map((x) => `<li><span>${esc(x)}</span></li>`).join("")}</ol>` : `<p class="muted">To be added.</p>`;
+    const idx = INV.indexOf(inv), next = INV[(idx + 1) % INV.length];
+    $("#case").innerHTML = `
+      <div class="case-hero">
+        <div style="display:grid;gap:24px">
+          <a class="eyebrow" href="investigations.html#${esc(inv.axis)}" style="text-decoration:none">${esc(axisTitle(inv.axis))}</a>
+          <h1 class="h2">${esc(inv.title)}</h1>
+          <p class="body-l">${esc(inv.dek)}</p>
+          ${chips(inv.formats)}
+        </div>
+        <div style="display:grid;gap:16px">
+          ${frame(inv.image, inv.title)}
+          ${inv.imageCredit ? `<p class="mono muted" style="margin:0">${esc(inv.imageCredit)}</p>` : ""}
+          <dl class="dossier">
+            <div class="dossier-head"><span>Case file</span><span>${esc(inv.id)}</span></div>
+            <div class="dossier-row"><dt>Outlet</dt><dd>${esc(inv.outlet)}</dd></div>
+            <div class="dossier-row"><dt>Year</dt><dd>${esc(inv.year)}</dd></div>
+            <div class="dossier-row"><dt>My role</dt><dd>${esc(inv.role)}</dd></div>
+            <div class="dossier-row"><dt>Tools</dt><dd>${esc((c.tools || []).join(", ") || "—")}</dd></div>
+            ${inv.funding ? `<div class="dossier-row"><dt>Support</dt><dd>${esc(inv.funding)}</dd></div>` : ""}
+          </dl>
+        </div>
+      </div>
+      ${c.question ? `<div class="case-body"><h3>Question</h3><p class="case-question">${esc(c.question)}</p></div>` : ""}
+      <div class="case-body"><h3>Method</h3>${list(c.method)}</div>
+      <div class="case-body"><h3>Tools</h3>${c.tools && c.tools.length ? `<div class="tool-list">${c.tools.map((t) => `<span>${esc(t)}</span>`).join("")}</div>` : `<p class="muted">To be added.</p>`}</div>
+      <div class="case-body"><h3>Findings</h3>${list(c.findings)}</div>
+      <div class="case-body"><h3>Impact</h3>${list(c.impact)}</div>
+      ${c.team && c.team.length ? `<div class="case-body"><h3>Team</h3><div class="credits" style="max-width:640px"><ul>${c.team.map((t) => `<li><span>${esc(t.name)}</span><span>${esc(t.role)}</span></li>`).join("")}</ul></div></div>` : ""}
+      ${inv.print ? `<div class="case-body"><h3>Print edition</h3><a class="print" href="${esc(inv.print.pdf)}" target="_blank" rel="noopener"><img src="${esc(inv.print.image)}" alt="Printed pages of ${esc(inv.title)}" loading="lazy"><span class="mono">${esc(inv.print.caption)} ↗</span></a></div>` : ""}
+      <div class="case-body"><h3>Published</h3>${inv.links && inv.links.length ? `<div class="products">${inv.links.map((l) => `<a href="${esc(l.url)}" target="_blank" rel="noopener"><span class="mono muted">${esc(l.type || "link")}</span><span>${esc(l.label)}</span></a>`).join("")}</div>` : `<p class="muted">Links to be added.</p>`}</div>
+      <div class="section" style="border-bottom:0;display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px">
+        <a class="arrow-link" href="investigations.html">All investigations</a>
+        <a class="arrow-link" href="case.html?id=${encodeURIComponent(next.id)}">Next: ${esc(next.title.slice(0, 48))}${next.title.length > 48 ? "…" : ""}</a>
+      </div>`;
+  }
+
+  /* ---------- Data & code ---------- */
+  function data() {
+    $("#data-grid").innerHTML = window.DATA_PROJECTS.map((d) => {
+      const rel = d.related ? INV.find((i) => i.id === d.related) : null;
+      return `<article class="data-card${d.placeholder ? " is-placeholder" : ""}">
+        ${frame(d.image, d.title, "wide")}
+        <div class="inner">
+          <div class="card-meta"><span>${esc(d.type)}</span>${d.placeholder ? '<span class="tag-todo">To be added</span>' : ""}</div>
+          <h2 class="h3">${esc(d.title)}</h2>
+          <p class="card-dek">${esc(d.summary)}</p>
+          <dl class="kv">
+            <dt>Tools</dt><dd>${esc(d.tools.join(", "))}</dd>
+            <dt>Data</dt><dd>${esc(d.data.join(" · "))}</dd>
+            ${rel ? `<dt>Story</dt><dd><a href="case.html?id=${encodeURIComponent(rel.id)}">${esc(rel.title)}</a></dd>` : ""}
+          </dl>
+          ${d.repo ? `<a class="repo" href="${esc(d.repo)}" target="_blank" rel="noopener"><span>${esc(d.repo.replace("https://github.com/", "github / "))}</span><span>↗</span></a>`
+                   : `<span class="repo missing"><span>Repository to be added</span></span>`}
+          ${d.demo ? `<a class="arrow-link" href="${esc(d.demo)}" target="_blank" rel="noopener">Open map / demo</a>` : ""}
+        </div></article>`;
+    }).join("");
+  }
+
+  /* ---------- Audiovisual ---------- */
+  function audiovisual() {
+    $("#av-list").innerHTML = window.AUDIOVISUAL.map((v) => `
+      <article class="av">
+        <div style="display:grid;gap:20px">
+          <div class="video" data-yt="${esc(v.youtubeId)}">
+            <a class="poster" href="${esc(v.url)}" target="_blank" rel="noopener" aria-label="Play ${esc(v.title)}">
+              ${v.poster ? `<img src="${esc(v.poster)}" alt="" loading="lazy">` : v.youtubeId ? `<img src="https://i.ytimg.com/vi/${esc(v.youtubeId)}/hqdefault.jpg" alt="" loading="lazy" onerror="this.remove()">` : ""}
+              <span class="play">▶</span>
+            </a>
+          </div>
+          <div class="card-meta"><span>${esc(v.outlet)} · ${esc(v.year)}</span><span>${esc(v.duration)}</span></div>
+          <h2 class="h2" style="font-size:clamp(30px,3.6vw,48px)">${esc(v.title)}</h2>
+          <p class="body-l">${esc(v.summary)}</p>
+        </div>
+        <aside class="credits" aria-label="Credits">
+          <div class="credits-head"><span>Credits</span><span>${esc(v.year)}</span></div>
+          <div class="my">
+            <span class="mono muted">My work</span>
+            <div class="chips">${v.myRoles.map((r) => `<span class="chip solid">${esc(r)}</span>`).join("")}</div>
+            <p style="margin:0">${esc(v.myWork)}</p>
+          </div>
+          <ul>${v.credits.map((c) => `<li><span>${esc(c.name)}</span><span>${esc(c.role)}</span></li>`).join("")}</ul>
+          ${v.funding ? `<p class="mono muted" style="margin:0;padding:12px 18px;border-top:1px solid var(--rule)">${esc(v.funding)}</p>` : ""}
+        </aside>
+      </article>`).join("");
+    // Swap poster for the player on click (keeps pages light)
+    document.querySelectorAll(".video[data-yt]").forEach((box) => {
+      const id = box.dataset.yt; if (!id) return;
+      box.querySelector(".poster").addEventListener("click", (e) => {
+        e.preventDefault();
+        box.innerHTML = `<iframe src="https://www.youtube-nocookie.com/embed/${encodeURIComponent(id)}?autoplay=1" title="Video" allow="autoplay; encrypted-media; picture-in-picture" allowfullscreen></iframe>`;
+      });
+    });
+  }
+
+  /* ---------- About ---------- */
+  function about() {
+    const A = window.ABOUT;
+    $("#about-photo").innerHTML = frame(A.portrait, S.name, "tall");
+    $("#about-bio").innerHTML = A.bio.map((p) => `<p>${esc(p)}</p>`).join("");
+    const ul = (arr) => `<ul>${arr.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>`;
+    const tl = (arr) => arr.length ? `<ul class="timeline">${arr.map((x) => `<li><span>${esc(x.year)}</span><span>${esc(x.text)}</span></li>`).join("")}</ul>` : `<p class="muted">To be added.</p>`;
+    $("#about-lists").innerHTML = `
+      <div><h3>Focus</h3>${ul(A.focus)}</div>
+      <div><h3>Skills</h3>${ul(A.skills)}</div>
+      <div><h3>Experience</h3>${tl(A.experience)}</div>
+      <div><h3>Recognition & grants</h3>${tl(A.recognition)}</div>
+      <div><h3>Languages</h3>${ul(A.languages)}</div>`;
+  }
+
+  /* ---------- Work with me ---------- */
+  function work() {
+    $("#services").innerHTML = window.SERVICES.map((s, i) => `
+      <div class="service"><span class="n">0${i + 1}</span><h2 class="h3">${esc(s.title)}</h2><p>${esc(s.text)}</p></div>`).join("");
+    const mail = $("#mail"); mail.textContent = S.email; mail.href = `mailto:${S.email}`;
+    $("#contact-links").innerHTML = S.socials.map((s) => `<a class="btn ghost" href="${esc(s.url)}" target="_blank" rel="noopener">${esc(s.label)}</a>`).join("") +
+      (S.cv ? `<a class="btn" href="${esc(S.cv)}">Download CV</a>` : "");
+  }
+
+  chrome();
+  ({ home, investigations, case: caseFile, data, audiovisual, about, work }[page] || (() => {}))();
+})();

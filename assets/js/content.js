@@ -1,0 +1,485 @@
+/* ============================================================
+   SITE CONTENT
+   Edit this file to update the whole site. You never need to
+   touch the HTML: every page reads from here.
+
+   Tips
+   - Images: put files in /assets/img/ and write the path, e.g.
+     image: "assets/img/huaylillas.jpg". Leave "" to show a
+     placeholder frame.
+   - Entries with  placeholder: true  show as "To be added".
+     Replace the text and delete that line when ready.
+   - formats can be any of: "text", "video", "data", "audio", "photo"
+   ============================================================ */
+
+window.SITE = {
+  name: "Valeria Vicente Vásquez",
+  shortName: "Valeria Vicente",
+  role: "Investigative journalist",
+  location: "Lima, Peru",
+  // Value proposition (one or two lines)
+  tagline:
+    "I investigate how mining, organized crime and power shape lives in Peru — and turn the data into stories people feel.",
+  // Short description under the tagline
+  intro:
+    "I report on socio-environmental conflicts, extractive industries, organized crime and politics from inside the country. I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them.",
+  email: "valeria.vicentevasquez@gmail.com",
+  cv: "", // e.g. "assets/cv-valeria-vicente.pdf"
+  socials: [
+    { label: "LinkedIn", url: "https://www.linkedin.com/in/valeria-alejandra-vicente-vasquez/" },
+    { label: "Instagram", url: "https://www.instagram.com/valeriavicentev" },
+    { label: "X", url: "https://x.com/valeriavicentev" },
+    { label: "GitHub", url: "https://github.com/valeriavicentev" },
+  ],
+  publishedIn: ["El País", "Mongabay Latam", "El Foco", "Hildebrandt en sus trece"], // outlets for the "Published in" strip
+};
+
+/* ---------- Investigation axes ---------- */
+window.AXES = [
+  {
+    id: "extractivism",
+    title: "Extractivism & Territory",
+    blurb:
+      "Mining concessions, water, land and the communities who live where the resources are.",
+  },
+  {
+    id: "organized-crime",
+    title: "Organized Crime",
+    blurb:
+      "Illegal economies, the networks behind them and the people caught in between.",
+  },
+  {
+    id: "power",
+    title: "Power & Corruption",
+    blurb:
+      "Public works, contracts and decisions that move money away from the public interest.",
+  },
+];
+
+/* ---------- Investigations (6–10) ---------- */
+window.INVESTIGATIONS = [
+  {
+    id: "huaylillas",
+    axis: "extractivism",
+    featured: true,
+    title:
+      "Peruvian women farmers create an herbarium to protect medicinal plants threatened by mining",
+    dek:
+      "In Huaylillas, a high-Andean conservation site in La Libertad, 71 mining concessions overlap 98% of the protected area. Nine Quechua women answered by documenting 76 plant species.",
+    outlet: "Mongabay Latam",
+    year: 2026,
+    formats: ["text", "video", "data"],
+    role: "Reporter · Data analysis", // TODO: confirm your role
+    image: "assets/img/huaylillas.jpg",
+    imageCredit: "Photo: Alessandra Rozas / Mongabay Latam",
+    links: [
+      { label: "Read the story", type: "text", url: "https://es.mongabay.com/2026/12/mujeres-campesinas-peru-crean-herbolario-proteger-plantas-medicinales-amenazadas-mineria/" },
+      { label: "Watch the video", type: "video", url: "https://www.youtube.com/watch?v=HrT0cvfi95k" },
+    ],
+    caseFile: {
+      question:
+        "What is at stake in a regional conservation site when almost all of its subsoil has already been granted to mining?",
+      method: [
+        "Analysis of active mining rights in Peru's Geological and Mining Cadastre Information System (GEOCATMIN), cross-referenced with the boundaries of the Huaylillas conservation site.",
+        "Geographic analysis of the National Geographic Institute's hydrography to map rivers and streams inside the area.",
+        "Field reporting in the Juan Velasco Alvarado peasant community, above 4,200 m.",
+        "Interviews with farmers, a biologist, lawyers, the provincial mayor and the regional government; requests to the National Water Authority (ANA) and to the mining companies.",
+      ],
+      tools: ["GEOCATMIN mining cadastre", "IGN hydrography layers", "GIS mapping", "Spreadsheet analysis"],
+      findings: [
+        "71 active concessions, held by 59 companies and 12 individuals.",
+        "Concessions overlap more than 16,800 ha — about 98% of the conservation site.",
+        "27 lagoons, at least 5 rivers and 18 streams (≈56 km) feed the province's water supply.",
+        "The National Water Authority has not yet delimited the headwaters inside the site.",
+      ],
+      impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
+        { name: "Alessandra Rozas", role: "Photography, video" },
+      ],
+    },
+  },
+  {
+    id: "morococha",
+    axis: "extractivism",
+    title: "Morococha: a ghost town, or the cost of the energy transition in Peru",
+    // TODO: confirm the dek against the published piece
+    dek:
+      "The old mining town of Morococha was emptied to make way for Toromocho, Chinalco's copper mine. What is left of it shows who pays for the minerals of the energy transition.",
+    outlet: "El País — América Futura",
+    year: 2026,
+    formats: ["text", "photo"],
+    role: "Reporter",
+    image: "", // TODO: add a photo by Alessandra Rozas, e.g. "assets/img/morococha.jpg"
+    imageCredit: "Photo: Alessandra Rozas",
+    links: [
+      { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2026-09-14/morococha-un-pueblo-fantasma-o-el-costo-de-la-transicion-energetica-en-peru.html" },
+    ],
+    caseFile: {
+      question: "", method: [], tools: [], findings: [], impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
+        { name: "Alessandra Rozas", role: "Photography" },
+      ],
+    },
+  },
+  {
+    id: "andean-soils",
+    axis: "extractivism",
+    title: "The fight of Peruvian farmers to heal lands sickened by climate change",
+    // TODO: confirm the dek against the published piece
+    dek:
+      "In the Peruvian Andes, farming communities are restoring soils worn out by drought, frost and erratic rains to keep feeding themselves.",
+    outlet: "El País — América Futura",
+    year: 2024,
+    formats: ["text", "photo"],
+    role: "Reporter",
+    image: "", // TODO: add a photo by Luis Javier Maguiña
+    imageCredit: "Photo: Luis Javier Maguiña",
+    links: [
+      { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2024-10-12/la-lucha-de-los-campesinos-peruanos-para-sanar-sus-tierras-enfermas-por-el-cambio-climatico.html" },
+    ],
+    caseFile: {
+      question: "", method: [], tools: [], findings: [], impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
+        { name: "Luis Javier Maguiña", role: "Photography" },
+      ],
+    },
+  },
+  {
+    id: "awajun-potters",
+    axis: "organized-crime",
+    title: "The Awajún potters resisting illegal mining in the Peruvian Amazon",
+    // TODO: confirm the dek against the published piece
+    dek:
+      "As illegal gold mining spreads along the rivers of Amazonas, Awajún women keep their pottery — and their claim to the territory — alive.",
+    outlet: "El País — América Futura",
+    year: 2025,
+    formats: ["text", "photo"],
+    role: "Reporter",
+    image: "", // TODO: add a photo by Luis Javier Maguiña
+    imageCredit: "Photo: Luis Javier Maguiña",
+    links: [
+      { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
+    ],
+    caseFile: {
+      question: "", method: [], tools: [], findings: [], impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, writing" },
+        { name: "Luis Javier Maguiña", role: "Photography" },
+      ],
+    },
+  },
+  {
+    id: "contra-el-ambiente",
+    axis: "organized-crime",
+    title: "Against the environment: the timber business behind Willax's campaign",
+    dek:
+      "For a year and a half, the TV channel Willax attacked environmental groups, Indigenous leaders and the regional government of Madre de Dios. Behind the campaign: the timber business of its owner, Erasmo Wong.",
+    outlet: "Hildebrandt en sus trece (print)",
+    year: 2025,
+    formats: ["text", "data"],
+    role: "Reporter · Geospatial analysis",
+    image: "assets/img/contra-map.jpg",
+    imageCredit: "Map published in Hildebrandt en sus trece. The yellow area is the planned expansion of the Madre de Dios Territorial Reserve.",
+    links: [
+      { label: "Read the print edition (PDF)", type: "pdf", url: "assets/docs/contra-el-ambiente.pdf" },
+    ],
+    print: {
+      image: "assets/img/contra-spread.jpg",
+      pdf: "assets/docs/contra-el-ambiente.pdf",
+      caption: "Hildebrandt en sus trece · 12 Sep 2025 · pp. 4–5 · Open PDF",
+    },
+    caseFile: {
+      question:
+        "Who profits from the media campaign against the expansion of a reserve for Indigenous peoples in isolation?",
+      method: [
+        "Geospatial analysis showed that the planned expansion of the Madre de Dios Territorial Reserve (in yellow) overlaps 14 forest concessions for timber extraction, including one held by Maderacre, Erasmo Wong's company.",
+        "Review of 11 reports aired by the Willax program “Contra Corriente” and of who appeared in them as sources.",
+        "Company records: capital increases, ownership and the 2022 purchase of 49,556 ha of concessions.",
+        "Export data from the trade-intelligence platform Veritrade and rankings from the Exporters' Association (ADEX).",
+        "Regional government, INDECOPI and prosecutors' files; requests for comment to Maderacre, Erasmo Wong and the program's director.",
+      ],
+      tools: ["Geospatial analysis (GIS)", "Forest concession maps", "Veritrade", "Public company registry", "Court & INDECOPI files"],
+      findings: [
+        "The reserve expansion overlaps 14 timber concessions; one belongs to Maderacre.",
+        "Maderacre manages 334,250 ha of forest and is Peru's fourth-largest timber exporter (ADEX).",
+        "It exported USD 22.9 million in timber over five years (Veritrade).",
+        "In 2022 it bought 49,556 ha inside the area planned for the reserve, from a company whose owner is investigated for timber laundering.",
+        "Willax's “Contra Corriente” aired 11 reports against environmental NGOs and Indigenous organizations.",
+      ],
+      impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, geospatial analysis, writing" },
+        { name: "César Zamalloa", role: "Photography" },
+      ],
+    },
+  },
+  {
+    id: "oxi-shell-companies",
+    axis: "power",
+    featured: true,
+    title: "Boluarte's government handed S/ 2,198 million in OXI projects to shell companies",
+    dek:
+      "130 Works-for-Taxes (OXI) projects went to 93 companies with no workers on payroll, warehouse offices or addresses that don't exist. Only 2 of the 130 projects signed under Boluarte have been completed.",
+    outlet: "El Foco",
+    year: 2025,
+    formats: ["text", "data"],
+    role: "Co-reporter · Data analysis",
+    image: "assets/img/oxi.jpg",
+    imageCredit: "Cover: El Foco",
+    links: [
+      { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2025/10/especiales/gobierno-de-dina-boluarte-entrego-s-2198-millones-en-proyectos-oxi-a-empresas-cascaron/" },
+    ],
+    caseFile: {
+      question:
+        "Who actually received the Works-for-Taxes projects the government presented as a success?",
+      method: [
+        "Built a database of the OXI projects awarded by Proinversión and the companies behind them.",
+        "Cross-referenced each company with tax records (SUNAT: workers on payroll, fiscal address), public registries (capital increases) and financial records.",
+        "Visited registered addresses with a network of regional reporters in La Libertad, Arequipa, Ica, Cajamarca and Loreto.",
+        "Interviews with specialists in public investment.",
+      ],
+      tools: ["Proinversión data", "SUNAT records", "Public registries (SUNARP)", "Spreadsheet analysis", "Datawrapper"],
+      findings: [
+        "S/ 2,198 million of the S/ 6,270 million in OXI projects went to 93 shell-like companies.",
+        "Most of them inflated their capital with old “reconstruction bonds”.",
+        "Only 2 of the 130 projects signed under Boluarte have been completed.",
+        "Ica concentrated S/ 939 million in 16 projects.",
+      ],
+      impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
+        { name: "Fabricio Cabrera Budén", role: "Reporting" },
+        { name: "Eloy Marchán", role: "Editor" },
+        { name: "Claudia Chávez, Zenaida Condori, Luis Amoretti, Bryan Agurto, Juan Rodríguez", role: "Regional reporting" },
+        { name: "Samantha Guevara", role: "Audiovisual editing" },
+        { name: "Juan Zapata, Miguel Vásquez Vicente", role: "Design" },
+      ],
+    },
+  },
+  {
+    id: "loreto-disinformation",
+    axis: "power",
+    featured: true,
+    title: "The disinformation cartel in Loreto",
+    dek:
+      "Public officials, local media and oil and construction businessmen built a fake-news machine in the Amazon to deny the existence of isolated Indigenous peoples, smear Indigenous organizations and push extractive projects.",
+    outlet: "El Foco",
+    year: 2024,
+    formats: ["text", "video", "data"],
+    role: "Editor",
+    image: "assets/img/loreto.jpg",
+    imageCredit: "Cover: El Foco",
+    funding:
+      "Funded by the European Union through the project “Juntando fuerzas y voces por la defensa de las libertades fundamentales y la democracia plena para América Latina”.",
+    links: [
+      { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2024/11/especiales/el-cartel-de-la-desinformacion-en-loreto/" },
+      { label: "Watch the mini-documentary", type: "video", url: "https://www.youtube.com/watch?v=BumQ2GY4AQA" },
+    ],
+    caseFile: {
+      question:
+        "Who is behind the campaign denying isolated Indigenous peoples in Loreto — and what do they gain?",
+      method: [
+        "Two-month investigation into the network: systematic review of nearly a hundred Facebook and X posts and 17 statements from the Coordinadora por el Desarrollo Sostenible de Loreto (2022–2024).",
+        "Company and public-procurement records of the network's leaders and the local media they own.",
+        "Fact-checking of viral claims, such as NGOs causing the 2024 forest fires.",
+        "Interviews with Indigenous leaders, researchers and the people targeted by the campaign.",
+      ],
+      tools: ["Social media monitoring", "Public procurement records", "Company registries", "Fact-checking", "Data visualization"],
+      findings: [
+        "The network's leader owns three local media outlets; his companies won S/ 13 million in public works.",
+        "Between Nov 2022 and Mar 2024 the group issued 17 statements denying isolated peoples in Loreto.",
+        "Serfor data contradicts the claim that NGOs caused the fires: 98% were caused by human activity for farming.",
+      ],
+      impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Editor" },
+        { name: "Gabriela Medrano", role: "Reporter" },
+        { name: "Ricardo Dávila", role: "Reporter" },
+        { name: "Alessandra Rozas", role: "Video editing, photography" },
+        { name: "Leonardo Cucho", role: "Design, data visualization" },
+      ],
+    },
+  },
+  {
+    id: "representation-week",
+    axis: "power",
+    title: "A week without oversight",
+    dek:
+      "Lima's members of Congress receive a monthly allowance for their “representation weeks”. Some used them for tourism or political campaigning; others stayed in their offices.",
+    outlet: "El Foco",
+    year: 2022,
+    formats: ["text", "data"],
+    role: "Co-reporter · Data analysis",
+    image: "assets/img/semana.jpg",
+    imageCredit: "Image: El Foco",
+    funding:
+      "Produced within the Specialization Course in Journalism and Politics (PUCP, International IDEA and Fundación Gustavo Mohme Llona).",
+    links: [
+      { label: "Read the investigation", type: "text", url: "https://elfoco.pe/2022/10/politica/semana-sin-fiscalizacion/" },
+    ],
+    caseFile: {
+      question: "What do Lima's legislators actually do during their paid representation weeks?",
+      method: [
+        "We analyzed and systematized the 291 representation-week reports filed by the 33 members of Congress for Lima, covering ten representation weeks (September 2021 – August 2022).",
+        "Cross-checked reported activities against the Congress visitor log and public sources.",
+      ],
+      tools: ["Congress transparency reports", "Visitor logs", "Spreadsheet analysis"],
+      findings: [
+        "Each legislator receives S/ 2,800 a month for representation weeks — about S/ 1.1 million paid to the 33 so far — with no obligation to account for the money.",
+        "Some trips were tourism, including visits to Arequipa museums and Machu Picchu.",
+        "Fujimorismo reported 73 activities; fewer than a third were in person.",
+      ],
+      impact: [],
+      team: [
+        { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
+        { name: "Ghiomara Rafaele", role: "Reporting" },
+        { name: "Fabricio Cabrera", role: "Reporting" },
+      ],
+    },
+  },
+];
+
+/* ---------- Data & code ---------- */
+window.DATA_PROJECTS = [
+  {
+    id: "huaylillas-overlap",
+    title: "Huaylillas: mining concessions vs. conservation",
+    summary: "Spatial overlap between active mining rights and a regional conservation site, plus the water bodies inside it.",
+    type: "Map · Spatial analysis",
+    tools: ["GEOCATMIN", "GIS"],
+    data: ["GEOCATMIN mining cadastre", "IGN hydrography", "Regional ordinance boundaries"],
+    repo: "", demo: "", related: "huaylillas",
+    image: "assets/img/huaylillas.jpg",
+  },
+  {
+    id: "madre-de-dios-reserve",
+    title: "Madre de Dios: a reserve for isolated peoples vs. timber concessions",
+    summary: "The planned expansion of the Madre de Dios Territorial Reserve overlaps 14 forest concessions, one of them Maderacre's.",
+    type: "Map · Geospatial analysis",
+    tools: ["GIS"],
+    data: ["Forest concessions (Madre de Dios)", "Territorial Reserve expansion boundary"],
+    repo: "", demo: "", related: "contra-el-ambiente",
+    image: "assets/img/contra-map.jpg",
+  },
+  {
+    id: "oxi-database",
+    title: "OXI projects and the companies behind them",
+    summary: "130 Works-for-Taxes projects cross-referenced with tax, registry and financial records of 93 companies.",
+    type: "Database · Cross-referencing",
+    tools: ["Spreadsheets", "Datawrapper"],
+    data: ["Proinversión", "SUNAT", "SUNARP"],
+    repo: "", demo: "", related: "oxi-shell-companies",
+    image: "assets/img/oxi.jpg",
+  },
+  {
+    id: "representation-reports",
+    title: "291 representation-week reports",
+    summary: "Systematization of every report filed by Lima's 33 legislators over ten representation weeks.",
+    type: "Dataset · Systematization",
+    tools: ["Spreadsheets"],
+    data: ["Congress of Peru reports", "Visitor logs"],
+    repo: "", demo: "", related: "representation-week",
+    image: "assets/img/semana.jpg",
+  },
+];
+
+/* ---------- Audiovisual ---------- */
+window.AUDIOVISUAL = [
+  {
+    id: "huaylillas-video",
+    title: "The herbarium of Huaylillas",
+    summary: "Women farmers in the Peruvian highlands map the medicinal plants that mining could erase.",
+    outlet: "Mongabay Latam",
+    year: 2026,
+    duration: "",
+    youtubeId: "HrT0cvfi95k",
+    poster: "assets/img/huaylillas.jpg",
+    url: "https://www.youtube.com/watch?v=HrT0cvfi95k",
+    myWork: "Describe your work on this piece: what you researched, wrote and produced.", // TODO
+    myRoles: ["Research", "Reporting"], // TODO: e.g. "Producer", "Script"
+    credits: [
+      { name: "Valeria Vicente Vásquez", role: "Research, reporting" }, // TODO
+      { name: "Alessandra Rozas", role: "Camera, photography" }, // TODO: confirm
+    ],
+  },
+  {
+    id: "loreto-minidoc",
+    title: "The disinformation cartel in Loreto",
+    summary: "A mini-documentary on the network of officials, local media and businessmen spreading fake news against Indigenous peoples in the Amazon.",
+    outlet: "El Foco",
+    year: 2024,
+    duration: "",
+    youtubeId: "BumQ2GY4AQA",
+    poster: "assets/img/loreto.jpg",
+    url: "https://www.youtube.com/watch?v=BumQ2GY4AQA",
+    myWork: "I edited the investigation and coordinated the reporting team. Add here your work on the script or production.", // TODO
+    myRoles: ["Editor"],
+    credits: [
+      { name: "Valeria Vicente Vásquez", role: "Editor" },
+      { name: "Gabriela Medrano", role: "Reporter" },
+      { name: "Ricardo Dávila", role: "Reporter" },
+      { name: "Alessandra Rozas", role: "Video editing, photography" },
+      { name: "Leonardo Cucho", role: "Design, data visualization" },
+    ],
+    funding: "Funded by the European Union.",
+  },
+];
+
+/* ---------- About ---------- */
+window.ABOUT = {
+  portrait: "", // e.g. "assets/img/portrait.jpg"
+  bio: [
+    "I'm a Peruvian investigative journalist. I cover socio-environmental conflicts, extractive industries, organized crime and politics — the stories that happen far from Lima's headlines but decide what happens to the country.",
+    "I take problems and turn them into stories. Mining expansion, illegal economies or corruption in public works are hard to explain; I start from the people who live them, and use data to show the scale.",
+    "I'm specializing in storytelling, data analysis and programming. What drives me is meeting people and places: almost everyone has something to say, and my job is to make others feel it — moved or outraged, depending on the case.",
+  ],
+  focus: [
+    "Socio-environmental conflicts",
+    "Extractive industries",
+    "Organized crime",
+    "Politics & public spending",
+  ],
+  skills: [
+    "Investigative & field reporting",
+    "Data analysis & mapping",
+    "Programming (Python, Git)", // TODO: adjust
+    "Documentary storytelling",
+    "Event communications",
+  ],
+  experience: [
+    {
+      year: "2025–2026",
+      text: "Communications team, Instituto Prensa y Sociedad (IPYS). Organization and production of the Latin American Investigative Journalism Conference (COLPIN) — Punta Cana 2026 and the previous edition.",
+    },
+    { year: "2024–2026", text: "Contributor to El País (América Futura) and Mongabay Latam." },
+    { year: "2022–2025", text: "Investigative reporter and editor, El Foco." }, // TODO: confirm dates and role
+    { year: "2025", text: "Contributor, Hildebrandt en sus trece." },
+  ],
+  recognition: [
+    // { year: "2026", text: "Award or grant name — organization" },
+  ],
+  languages: ["Spanish (native)", "English"], // TODO
+};
+
+/* ---------- Work with me ---------- */
+window.SERVICES = [
+  {
+    title: "Investigative reporting",
+    text: "Long-form investigations on extractive industries, organized crime and public spending in Peru, from pitch to publication.",
+  },
+  {
+    title: "Data analysis & mapping",
+    text: "Cleaning, cross-referencing and mapping public records — mining cadastres, contracts, budgets — with reproducible code.",
+  },
+  {
+    title: "Documentary production",
+    text: "Research, scripting and field production for short documentaries and video stories.",
+  },
+  {
+    title: "Field production in Peru",
+    text: "Access, logistics and reporting support for international teams working in the Andes and the Amazon.",
+  },
+];
