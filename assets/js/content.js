@@ -314,7 +314,7 @@ window.INVESTIGATIONS = [
     formats: ["text", "data"],
     role: "Co-reporter · Data analysis",
     image: "assets/img/semana.jpg",
-    imageCredit: "Image: El Foco",
+    imageCredit: "Design: Fabiola Granda / El Foco",
     funding:
       "Produced within the Specialization Course in Journalism and Politics (PUCP, International IDEA and Fundación Gustavo Mohme Llona).",
     links: [
@@ -337,6 +337,7 @@ window.INVESTIGATIONS = [
         { name: "Valeria Vicente Vásquez", role: "Reporting, data analysis" },
         { name: "Ghiomara Rafaele", role: "Reporting" },
         { name: "Fabricio Cabrera", role: "Reporting" },
+        { name: "Fabiola Granda", role: "Design" },
       ],
     },
   },
