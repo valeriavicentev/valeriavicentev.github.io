@@ -509,9 +509,8 @@ window.AUDIOVISUAL = [
 window.ABOUT = {
   portrait: "", // e.g. "assets/img/portrait.jpg"
   bio: [
-    "I'm a Peruvian investigative journalist. I cover socio-environmental conflicts, extractive industries, organized crime and politics — the stories that happen far from Lima's headlines but decide what happens to the country.",
-    "I take problems and turn them into stories. Mining expansion, illegal economies or corruption in public works are hard to explain; I start from the people who live them, and use data to show the scale.",
-    "I'm specializing in storytelling, data analysis and programming. What drives me is meeting people and places: almost everyone has something to say, and my job is to make others feel it — moved or outraged, depending on the case.",
+    "I'm a Peruvian investigative journalist. I cover socio-environmental conflicts, extractive industries, organized crime and politics. I specialize in storytelling, data analysis and programming.",
+    "My work has been published in El País América, the weekly Hildebrandt en sus trece, Mongabay Latam, the daily La República and El Foco. I believe in journalism as a tool to explain complex problems and to shape public debate.",
   ],
   focus: [
     "Socio-environmental conflicts",
