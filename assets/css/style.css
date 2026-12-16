@@ -341,3 +341,8 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .frame.contain { background: var(--paper); outline: 1px solid var(--rule); outline-offset: -1px; }
 .frame.contain img { object-fit: contain; filter: none; }
 .frame.contain::after { display: none; }
+
+/* Published line under the format chips */
+.published-line { margin: 0; font-size: 15px; color: var(--stone); }
+.published-line strong { color: var(--ink); font-weight: 500; }
+.funding-line { margin: -12px 0 0; font-size: 12px; line-height: 1.5; max-width: 52ch; }

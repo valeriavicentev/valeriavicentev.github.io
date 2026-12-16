@@ -167,6 +167,13 @@
   }
 
   /* ---------- Case file ---------- */
+  const MONTHS = ["January","February","March","April","May","June","July","August","September","October","November","December"];
+  function pubDate(inv) {
+    if (!inv.date) return String(inv.year);
+    const [y, m] = inv.date.split("-").map(Number);
+    return `${MONTHS[m - 1]} ${y}`;
+  }
+
   function caseFile() {
     const id = new URLSearchParams(location.search).get("id");
     const inv = INV.find((i) => i.id === id) || INV[0];
@@ -181,17 +188,11 @@
           <h1 class="h2">${esc(inv.title)}</h1>
           <p class="body-l">${esc(inv.dek)}</p>
           ${chips(inv.formats)}
+          <p class="published-line">Published in <strong>${esc(inv.outlet)}</strong> · ${esc(pubDate(inv))}</p>
+          ${inv.funding ? `<p class="mono muted funding-line">${esc(inv.funding)}</p>` : ""}
         </div>
         <div style="display:grid;gap:16px">
           ${gallery(inv)}
-          <dl class="dossier">
-            <div class="dossier-head"><span>Case file</span><span>${esc(inv.id)}</span></div>
-            <div class="dossier-row"><dt>Outlet</dt><dd>${esc(inv.outlet)}</dd></div>
-            <div class="dossier-row"><dt>Year</dt><dd>${esc(inv.year)}</dd></div>
-            <div class="dossier-row"><dt>My role</dt><dd>${esc(inv.role)}</dd></div>
-            <div class="dossier-row"><dt>Tools</dt><dd>${esc((c.tools || []).join(", ") || "—")}</dd></div>
-            ${inv.funding ? `<div class="dossier-row"><dt>Support</dt><dd>${esc(inv.funding)}</dd></div>` : ""}
-          </dl>
         </div>
       </div>
       ${c.question ? `<div class="case-body"><h3>Question</h3><p class="case-question">${esc(c.question)}</p></div>` : ""}
