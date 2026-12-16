@@ -110,7 +110,7 @@ window.INVESTIGATIONS = [
     year: 2026,
     formats: ["text", "photo"],
     role: "Reporter",
-    image: "", // TODO: add a photo by Alessandra Rozas, e.g. "assets/img/morococha.jpg"
+    image: "assets/img/morococha.jpg",
     imageCredit: "Photo: Alessandra Rozas",
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2026-09-14/morococha-un-pueblo-fantasma-o-el-costo-de-la-transicion-energetica-en-peru.html" },
