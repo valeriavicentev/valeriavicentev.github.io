@@ -22,7 +22,7 @@ window.SITE = {
     "Freelance journalist. I investigate socio-environmental conflicts, extractive industries, organized crime and politics in Peru and Latin America.",
   // Short description under the tagline
   intro:
-    "I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them. I believe in journalism and communication as tools to make complex realities visible and to shape public debate.",
+    "I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them.",
   email: "valeria.vicentevasquez@gmail.com",
   cv: "", // e.g. "assets/cv-valeria-vicente.pdf"
   socials: [
