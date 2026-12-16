@@ -196,6 +196,7 @@ window.INVESTIGATIONS = [
       { src: "assets/img/awajun-3.jpg", caption: "Julia Apikai Kunchikuo, one of the most experienced master potters in her community.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/awajun-4.jpg", caption: "A piece of Awajún pottery.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/awajun-5.jpg", caption: "Mother potters of the Cenepa River, in the Peruvian Amazon.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/awajun-6.jpg", caption: "In the Cenepa communities, mothers and daughters perfect the craft together.", credit: "Photo: Luis Javier Maguiña" },
     ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-09-27/las-ceramistas-awajun-que-resisten-a-la-mineria-ilegal-en-la-amazonia-peruana.html" },
