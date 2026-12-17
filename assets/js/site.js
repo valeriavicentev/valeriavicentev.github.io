@@ -281,10 +281,9 @@
     const tl = (arr) => arr.length ? `<ul class="timeline">${arr.map((x) => `<li><span>${esc(x.year)}</span><span>${esc(x.text)}</span></li>`).join("")}</ul>` : `<p class="muted">To be added.</p>`;
     $("#about-lists").innerHTML = `
       <div><h3>Focus</h3>${ul(A.focus)}</div>
-      <div><h3>Skills</h3>${ul(A.skills)}</div>
+      <div><h3>Skills</h3>${ul(A.skills)}<h3 style="margin-top:40px">Languages</h3>${ul(A.languages)}</div>
       <div><h3>Experience</h3>${tl(A.experience)}</div>
-      ${A.recognition && A.recognition.length ? `<div><h3>Recognition & grants</h3>${tl(A.recognition)}</div>` : ""}
-      <div><h3>Languages</h3>${ul(A.languages)}</div>`;
+      ${A.recognition && A.recognition.length ? `<div><h3>Recognition & grants</h3>${tl(A.recognition)}</div>` : ""}`;
   }
 
   /* ---------- Work with me ---------- */
