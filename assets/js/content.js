@@ -544,16 +544,6 @@ window.DATA_PROJECTS = [
     image: "assets/img/oxi.jpg",
   },
   {
-    id: "representation-reports",
-    title: "291 representation-week reports",
-    summary: "Systematization of every report filed by Lima's 33 legislators over ten representation weeks.",
-    type: "Dataset · Systematization",
-    tools: ["Spreadsheets"],
-    data: ["Congress of Peru reports", "Visitor logs"],
-    repo: "", demo: "", related: "representation-week",
-    image: "assets/img/semana.jpg",
-  },
-  {
     id: "escaner-minero",
     title: "Escáner Minero: a search engine for Peru's mining companies",
     summary: "Search 232 mining companies by name or tax ID and get one file with what each produces, its operating units on a map, poverty in those districts, the canon its regions receive, OEFA sanctions, Works-for-Taxes projects and social conflicts. Gemini drafts a reporting brief using only that company's records.",

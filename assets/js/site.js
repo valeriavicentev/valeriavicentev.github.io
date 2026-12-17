@@ -222,7 +222,7 @@
             ${rel ? `<dt>Story</dt><dd><a href="case.html?id=${encodeURIComponent(rel.id)}">${esc(rel.title)}</a></dd>` : ""}
           </dl>
           ${d.repo ? `<a class="repo" href="${esc(d.repo)}" target="_blank" rel="noopener"><span>${esc(d.repo.replace("https://github.com/", "github / ").replace("/tree/main/", " / "))}</span><span>↗</span></a>`
-                   : `<span class="repo missing"><span>Repository to be added</span></span>`}
+                   : ""}
           ${d.demo ? `<a class="arrow-link" href="${esc(d.demo)}" target="_blank" rel="noopener">${esc(d.demoLabel || "Open map / demo")}</a>` : ""}
         </div></article>`;
     }).join("");
