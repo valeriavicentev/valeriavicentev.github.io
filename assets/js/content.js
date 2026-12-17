@@ -287,7 +287,7 @@ window.INVESTIGATIONS = [
     year: 2026,
     date: "2026-08",
     formats: ["text", "data"],
-    role: "Reporter", // TODO: confirm your role
+    role: "Reporter",
     image: "assets/img/oxi-cartel.jpg",
     imageCredit: "Cover: El Foco",
     excerptLang: "es",
@@ -317,7 +317,8 @@ window.INVESTIGATIONS = [
         "During the investigation, the municipality annulled the contract.",
       ],
       team: [
-        { name: "Valeria Vicente Vásquez", role: "Reporting" }, // TODO: confirm credits
+        { name: "Valeria Vicente Vásquez", role: "Reporting" },
+        { name: "Renzo Estumbelo", role: "Research assistant" },
       ],
     },
   },
