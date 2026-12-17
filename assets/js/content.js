@@ -577,16 +577,6 @@ window.DATA_PROJECTS = [
     demo: "https://claude.ai/artifact/4GtcwpErweseFkVXx1MgCo", demoLabel: "Open the map",
     image: "assets/img/data-incendios.jpg",
   },
-  {
-    id: "public-safety-budget",
-    title: "Regional spending on public safety",
-    summary: "The budget of program 0030 (public safety) by regional government, consolidated across seven years (2020–2026) and animated to show how the ranking changes year by year.",
-    type: "Animated chart · R",
-    tools: ["R", "tidyverse", "gganimate"],
-    data: ["MEF — Consulta Amigable"],
-    repo: "", demo: "",
-    image: "",
-  },
 ];
 
 /* ---------- Audiovisual ---------- */
