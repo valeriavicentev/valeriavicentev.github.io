@@ -100,11 +100,14 @@ window.INVESTIGATIONS = [
         "What is at stake in a regional conservation site when almost all of its subsoil has already been granted to mining?",
       method: [
         "Analysis of active mining rights in Peru's Geological and Mining Cadastre Information System (GEOCATMIN), cross-referenced with the boundaries of the Huaylillas conservation site.",
-        "Geographic analysis of the National Geographic Institute's hydrography to map rivers and streams inside the area.",
+        "Geographic analysis cross-referencing the National Geographic Institute's (IGN) hydrography, the National Water Authority's (ANA) hydrographic units, the Comprehensive Registry for Mining Formalization (REINFO) and INGEMMET's Mining Rights and Cadastre System (SIDEMCAT), to map the rivers, streams, basins and informal miners inside the area.",
         "Field reporting in the Juan Velasco Alvarado peasant community, above 4,200 m.",
         "Interviews with farmers, a biologist, lawyers, the provincial mayor and the regional government; requests to the National Water Authority (ANA) and to the mining companies.",
       ],
       tools: ["GEOCATMIN mining cadastre", "IGN hydrography layers", "GIS mapping", "Spreadsheet analysis"],
+      sources: [
+        { label: "Huaylillas: concessions, REINFO and water — interactive map", type: "map", url: "https://claude.ai/artifact/XHuDvEV1RdsxXHhQDgtP5Z" },
+      ],
       findings: [
         "71 active concessions, held by 59 companies and 12 individuals.",
         "Concessions overlap more than 16,800 ha — about 98% of the conservation site.",
@@ -504,8 +507,8 @@ window.DATA_PROJECTS = [
     summary: "Spatial overlap between active mining rights and a regional conservation site, plus the water bodies inside it.",
     type: "Map · Spatial analysis",
     tools: ["GEOCATMIN", "GIS"],
-    data: ["GEOCATMIN mining cadastre", "IGN hydrography", "Regional ordinance boundaries"],
-    repo: "", demo: "", related: "huaylillas",
+    data: ["GEOCATMIN mining cadastre", "SIDEMCAT", "REINFO", "IGN hydrography", "ANA hydrographic units", "Regional ordinance boundaries"],
+    repo: "", demo: "https://claude.ai/artifact/XHuDvEV1RdsxXHhQDgtP5Z", related: "huaylillas",
     image: "assets/img/huaylillas.jpg",
   },
   {
