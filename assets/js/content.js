@@ -70,7 +70,7 @@ window.INVESTIGATIONS = [
     year: 2026,
     date: "2026-12",
     formats: ["text", "video", "data"],
-    role: "Reporter · Data analysis", // TODO: confirm your role
+    role: "Reporter",
     image: "assets/img/huaylillas.jpg",
     imageCredit: "Photo: Alessandra Rozas / Mongabay Latam",
     gallery: [
