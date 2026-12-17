@@ -185,6 +185,25 @@ window.INVESTIGATIONS = [
     },
   },
   {
+    id: "inca-canals",
+    axis: "extractivism",
+    title: "The farmers who tend Inca canals so Lima can drink, even in drought",
+    // TODO: replace with the published dek
+    dek:
+      "In the highlands above Lima, farming communities maintain ancient canals that help keep the capital supplied with water, even in times of drought.",
+    outlet: "El País — América Futura",
+    year: 2025,
+    date: "2025-02",
+    formats: ["text", "photo"],
+    role: "Reporter",
+    image: "", // TODO: add cover photo
+    imageCredit: "",
+    links: [
+      { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-02-06/los-campesinos-que-cuidan-los-canales-incas-para-que-lima-beba-incluso-cuando-hay-sequia.html" },
+    ],
+    caseFile: { method: [], team: [{ name: "Valeria Vicente Vásquez", role: "Reporting, writing" }] },
+  },
+  {
     id: "awajun-potters",
     axis: "organized-crime",
     title: "The Awajún potters resisting illegal mining in the Peruvian Amazon",
