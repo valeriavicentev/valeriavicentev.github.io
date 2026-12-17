@@ -573,7 +573,7 @@ window.ABOUT = {
   experience: [
     {
       year: "2025–2026",
-      text: "Communications team, Instituto Prensa y Sociedad (IPYS). Organization and production of the Latin American Investigative Journalism Conference (COLPIN). Project management with international donors to promote freedom of expression in Peru and Latin America.",
+      text: "Communications team, Instituto Prensa y Sociedad (IPYS). Organization and production of the Latin American Investigative Journalism Conference (COLPIN). Project management with international partners to promote freedom of expression in Peru and Latin America.",
     },
     { year: "2024–2026", text: "Contributor to El País (América Futura), Mongabay Latam, Hildebrandt en sus trece and the digital outlet El Foco." },
     { year: "2022–2024", text: "Editorial coordinator, Hildebrandt en sus trece (political newsweekly)." },
