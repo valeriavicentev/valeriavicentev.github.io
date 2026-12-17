@@ -639,7 +639,7 @@ window.ABOUT = {
     "My work has been published in El País América, Hildebrandt en sus trece, Mongabay Latam, La República and El Foco. I believe in journalism as a tool to explain complex issues.",
   ],
   bioEs: [
-    "Periodista. Cubro conflictos socioambientales, industrias extractivas, crimen organizado y cuestiones políticas. Me especializo en storytelling, análisis de datos y programación.",
+    "Periodista basada en Perú. Cubro conflictos socioambientales, industrias extractivas, crimen organizado y cuestiones políticas. Me especializo en storytelling, análisis de datos y programación.",
     "Mi trabajo ha sido publicado en El País América, el semanario Hildebrandt en sus trece, Mongabay Latam, el diario La República y el portal digital El Foco. Creo en el periodismo como una herramienta para explicar problemas complejos e incidir en el debate público.",
   ],
   focus: [
