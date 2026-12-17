@@ -195,7 +195,7 @@ window.INVESTIGATIONS = [
     date: "2025-02",
     formats: ["text", "photo"],
     role: "Reporter",
-    image: "", // TODO: add cover photo
+    image: "assets/img/inca-canals.jpg",
     imageCaption: "A woman takes part in the annual cleaning of the irrigation canals during La Champería, the Water Festival, in the community of San Pedro de Casta.",
     imageCredit: "Photo: Luis Javier Maguiña",
     excerptLang: "es",
