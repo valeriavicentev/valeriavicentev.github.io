@@ -283,7 +283,7 @@
       <div><h3>Focus</h3>${ul(A.focus)}</div>
       <div><h3>Skills</h3>${ul(A.skills)}</div>
       <div><h3>Experience</h3>${tl(A.experience)}</div>
-      <div><h3>Recognition & grants</h3>${tl(A.recognition)}</div>
+      ${A.recognition && A.recognition.length ? `<div><h3>Recognition & grants</h3>${tl(A.recognition)}</div>` : ""}
       <div><h3>Languages</h3>${ul(A.languages)}</div>`;
   }
 
