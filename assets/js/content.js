@@ -203,6 +203,7 @@ window.INVESTIGATIONS = [
       { src: "assets/img/inca-canals-2.jpg", caption: "Amunas are pre-Hispanic irrigation canals that collect rainfall and glacial seepage high in the mountains to feed the rivers.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/inca-canals-3.jpg", caption: "Indigenous women of San Pedro sing the “hualinas”, ceremonial songs that honor water and rain.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/inca-canals-4.jpg", caption: "The highlands of San Pedro de Casta.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/inca-canals-5.jpg", caption: "A farmer from San Pedro de Casta clears stones from the irrigation canal that carries water from the rains and glaciers.", credit: "Photo: Luis Javier Maguiña" },
     ],
     excerptLang: "es",
     excerpt: [
