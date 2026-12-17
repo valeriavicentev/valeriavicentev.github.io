@@ -201,6 +201,7 @@ window.INVESTIGATIONS = [
     gallery: [
       { src: "assets/img/inca-canals.jpg", caption: "A woman takes part in the annual cleaning of the irrigation canals during La Champería, the Water Festival, in the community of San Pedro de Casta.", credit: "Photo: Luis Javier Maguiña" },
       { src: "assets/img/inca-canals-2.jpg", caption: "Amunas are pre-Hispanic irrigation canals that collect rainfall and glacial seepage high in the mountains to feed the rivers.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/inca-canals-3.jpg", caption: "Indigenous women of San Pedro sing the “hualinas”, ceremonial songs that honor water and rain.", credit: "Photo: Luis Javier Maguiña" },
     ],
     excerptLang: "es",
     excerpt: [
