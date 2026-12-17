@@ -188,20 +188,27 @@ window.INVESTIGATIONS = [
     id: "inca-canals",
     axis: "extractivism",
     title: "The farmers who tend Inca canals so Lima can drink, even in drought",
-    // TODO: replace with the published dek
     dek:
-      "In the highlands above Lima, farming communities maintain ancient canals that help keep the capital supplied with water, even in times of drought.",
+      "A community in the Peruvian highlands leads an effort to withstand unpredictable rains and rising temperatures. Its work helps supply water to Peru's capital.",
     outlet: "El País — América Futura",
     year: 2025,
     date: "2025-02",
     formats: ["text", "photo"],
     role: "Reporter",
     image: "", // TODO: add cover photo
-    imageCredit: "",
+    imageCaption: "A woman takes part in the annual cleaning of the irrigation canals during La Champería, the Water Festival, in the community of San Pedro de Casta.",
+    imageCredit: "Photo: Luis Javier Maguiña",
+    excerptLang: "es",
+    excerpt: [
+      "Desde que tiene memoria, para Catalina Olivares Corpus el inicio de la temporada de lluvias es sinónimo de abundancia, trabajo y prosperidad. “El agua es la vida”, dice la agricultora de 88 años que vive en San Pedro de Casta, una comunidad campesina de la sierra de la región de Lima, en Perú. Pero, cuando las sequías empezaron a prolongarse y el reservorio de agua ya no alcanzaba para abastecer a todos los hogares, entendió que el clima y el cielo estaban cambiando.",
+      "Aunque es difícil establecer una fecha exacta, Catalina Olivares calcula que las lluvias en San Pedro de Casta se volvieron impredecibles hace 20 años. “El último invierno comenzó a finales de diciembre. A veces, llueve un mes y al siguiente ya no. A veces llegan en enero y al año siguiente en marzo”, asegura Olivares. En la comunidad campesina ubicada a 3.000 metros de altura, donde viven alrededor de 240 familias, el cambio climático ha deteriorado progresivamente los cultivos de tubérculos, plantas medicinales y frutas.",
+      "Con el pasar de las décadas, Catalina Olivares se percató que la producción comenzó a disminuir. La cosecha de papa y habas, de las que dependía para alimentarse y eran su principal fuente de ingresos económicos, era cada año más escasa. “Vendíamos hasta 40 costales de habas en Lima y 25 costales de papas al mes. Los años van pasando y ahora ni un sol ganamos de la papa. Ya no vendemos nada. Solo hay para comer”, se lamenta la agricultora.",
+      "El agua de las lluvias que almacenan los pozos municipales tampoco alcanza para abastecer a todos los hogares de la comunidad. Durante los meses de sequía, los grifos funcionan entre las 5 y las 10 de la mañana, y luego durante un par de horas más por la tarde. Los agricultores han establecido turnos para regar sus cultivos. Cada 20 días, un grupo de 10 comuneros accede a su ración de agua. No tienen acceso a agua potable, pues La Atarjea, la planta de tratamiento que provee a Lima, se encuentra varias millas río abajo.",
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2025-02-06/los-campesinos-que-cuidan-los-canales-incas-para-que-lima-beba-incluso-cuando-hay-sequia.html" },
     ],
-    caseFile: { method: [], team: [{ name: "Valeria Vicente Vásquez", role: "Reporting, writing" }] },
+    caseFile: { method: [], team: [{ name: "Valeria Vicente Vásquez", role: "Reporting, writing" }, { name: "Luis Javier Maguiña", role: "Photography" }] },
   },
   {
     id: "awajun-potters",
