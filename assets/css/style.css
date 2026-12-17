@@ -215,7 +215,9 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .timeline li span:first-child { font-family: var(--f-mono); font-size: 12px; color: var(--stone); padding-top: 3px; }
 
 /* ---------- Work with me ---------- */
-.services { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); border-top: 1px solid var(--ink); border-left: 1px solid var(--ink); }
+.services { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); border-top: 1px solid var(--ink); border-left: 1px solid var(--ink); }
+@media (max-width: 1000px) { .services { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) { .services { grid-template-columns: 1fr; } }
 .service { padding: 28px 24px 36px; border-right: 1px solid var(--ink); border-bottom: 1px solid var(--ink); display: grid; gap: 14px; align-content: start; }
 .service .n { font-family: var(--f-mono); font-size: 12px; color: var(--ore); }
 .service p { margin: 0; color: var(--stone); }
