@@ -534,16 +534,6 @@ window.DATA_PROJECTS = [
     image: "assets/img/huaylillas.jpg",
   },
   {
-    id: "oxi-database",
-    title: "OXI projects and the companies behind them",
-    summary: "130 Works-for-Taxes projects cross-referenced with tax, registry and financial records of 93 companies.",
-    type: "Database · Cross-referencing",
-    tools: ["Spreadsheets", "Datawrapper"],
-    data: ["Proinversión", "SUNAT", "SUNARP"],
-    repo: "", demo: "", related: "oxi-shell-companies",
-    image: "assets/img/oxi.jpg",
-  },
-  {
     id: "escaner-minero",
     title: "Escáner Minero: a search engine for Peru's mining companies",
     summary: "Search 232 mining companies by name or tax ID and get one file with what each produces, its operating units on a map, poverty in those districts, the canon its regions receive, OEFA sanctions, Works-for-Taxes projects and social conflicts. Gemini drafts a reporting brief using only that company's records.",
