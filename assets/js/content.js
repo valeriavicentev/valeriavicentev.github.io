@@ -198,6 +198,10 @@ window.INVESTIGATIONS = [
     image: "assets/img/inca-canals.jpg",
     imageCaption: "A woman takes part in the annual cleaning of the irrigation canals during La Champería, the Water Festival, in the community of San Pedro de Casta.",
     imageCredit: "Photo: Luis Javier Maguiña",
+    gallery: [
+      { src: "assets/img/inca-canals.jpg", caption: "A woman takes part in the annual cleaning of the irrigation canals during La Champería, the Water Festival, in the community of San Pedro de Casta.", credit: "Photo: Luis Javier Maguiña" },
+      { src: "assets/img/inca-canals-2.jpg", caption: "Amunas are pre-Hispanic irrigation canals that collect rainfall and glacial seepage high in the mountains to feed the rivers.", credit: "Photo: Luis Javier Maguiña" },
+    ],
     excerptLang: "es",
     excerpt: [
       "Desde que tiene memoria, para Catalina Olivares Corpus el inicio de la temporada de lluvias es sinónimo de abundancia, trabajo y prosperidad. “El agua es la vida”, dice la agricultora de 88 años que vive en San Pedro de Casta, una comunidad campesina de la sierra de la región de Lima, en Perú. Pero, cuando las sequías empezaron a prolongarse y el reservorio de agua ya no alcanzaba para abastecer a todos los hogares, entendió que el clima y el cielo estaban cambiando.",
