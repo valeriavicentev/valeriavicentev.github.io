@@ -143,6 +143,13 @@ window.INVESTIGATIONS = [
       { src: "assets/img/morococha-mine.jpg", caption: "The Toromocho mining project area, on September 19.", credit: "Photo: Alessandra Rozas" },
       { src: "assets/img/morococha-statue.jpg", caption: "Statue of a miner in Nueva Morococha.", credit: "Photo: Alessandra Rozas" },
     ],
+    excerptLang: "es",
+    excerpt: [
+      "Al pie del acantilado, Elvis Atachaua Ursúa mira los escombros del lugar donde antes vivía. “Desde acá se puede ver dónde estaba mi casa exactamente. Ahora ya no existe, todo lo han destruido”, recuerda. Atachahua Ursúa, de 47 años, con el rostro cuarteado por el frío y la mirada cansada, vivía en la Antigua Morococha, un pueblo que desapareció a finales de 2025 para dar pase a la expansión del campamento minero Toromocho, uno de los proyectos de cobre más importantes del Perú.",
+      "En la región Junín, ubicada en la sierra central del Perú, una zanja kilométrica corta la tierra a más de 4700 metros de altura. Se trata del proyecto “Toromocho”, una mina a tajo abierto que administra la empresa china Chinalco. Procesa 170 mil toneladas de roca mineralizada al día para extraer cobre. “Toromocho” genera el 8.5% de la producción nacional. Hace 15 años, Chinalco construyó una ciudad para reubicar a los más de 5 mil habitantes de Morococha, un pueblo ubicado a menos de 5 kilómetros de sus operaciones.",
+      "La llamaron “Nueva Morococha”. En diciembre de 2025, las últimas 5 familias que se resistían a mudarse fueron desalojadas. Más de 200 agentes de Policía Nacional del Perú irrumpieron en sus casas por una medida cautelar que solicitó Chinalco al Poder Judicial. Los comuneros apenas si pudieron sacar algunos objetos personales. Videos que circularon luego por WhatsApp mostraban cómo las viviendas fueron demolidas. Antes del desalojo, vivieron por años entre escombros, sin acceso a luz ni agua y escuchando explosiones todos los días.",
+      "Carlos Castro Torres, abogado de las familias de la Antigua Morococha, afirma que el desalojo fue irregular y que han interpuesto un proceso de amparo. En mayo último, el juez Jesús Santana Socualaya, quien autorizó el desalojo, solicitó al Ministerio Público que investigue a Chinalco por incumplir la prohibición expresa de no destruir las viviendas.",
+    ],
     links: [
       { label: "Read the story", type: "text", url: "https://elpais.com/america-futura/2026-09-14/morococha-un-pueblo-fantasma-o-el-costo-de-la-transicion-energetica-en-peru.html" },
     ],
