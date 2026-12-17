@@ -633,7 +633,7 @@ window.AUDIOVISUAL = [
 
 /* ---------- About ---------- */
 window.ABOUT = {
-  portrait: "", // e.g. "assets/img/portrait.jpg"
+  portrait: "assets/img/portrait.jpg",
   bio: [
     "I'm a journalist based in Perú. I cover socio-environmental conflicts, extractive industries, organized crime and politics. I specialize in storytelling, data analysis and programming.",
     "My work has been published in El País América, Hildebrandt en sus trece, Mongabay Latam, La República and El Foco. I believe in journalism as a tool to explain complex issues.",
