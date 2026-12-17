@@ -223,7 +223,7 @@ mark { background: var(--mint); color: #000; padding: 0 0.12em; border-radius: 0
 .service p { margin: 0; color: var(--stone); }
 .contact-block { display: grid; gap: 24px; padding-block: clamp(56px, 8vw, 112px); }
 .contact-block { container-type: inline-size; }
-.contact-block .big { display: inline-block; font-size: min(88px, 5.6cqi); font-weight: 500; letter-spacing: -0.035em; line-height: 1; text-decoration: none; white-space: nowrap; }
+.contact-block .big { display: inline-block; font-size: min(86px, 5.45cqi); font-weight: 500; letter-spacing: -0.035em; line-height: 1; text-decoration: none; white-space: nowrap; }
 .contact-block .big:hover { background: var(--mint); }
 
 /* ---------- Footer ---------- */
