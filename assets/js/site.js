@@ -54,9 +54,9 @@
   /* ---------- Pieces ---------- */
   const axisTitle = (id) => (AX.find((a) => a.id === id) || {}).title || "";
   const chips = (fs = []) => `<div class="chips">${fs.map((f) => `<span class="chip f-${esc(f)}">${esc(f)}</span>`).join("")}</div>`;
-  const frame = (src, alt, cls = "") =>
+  const frame = (src, alt, cls = "", empty = "Photo to be added") =>
     src ? `<div class="frame ${cls}"><img src="${esc(src)}" alt="${esc(alt)}" loading="lazy"></div>`
-        : `<div class="frame empty ${cls}"><span>Photo to be added</span></div>`;
+        : `<div class="frame empty ${cls}"><span>${esc(empty)}</span></div>`;
 
   /* Photo carousel for case files: inv.gallery = [{ src, caption, credit }] */
   function gallery(inv) {
@@ -211,7 +211,7 @@
     $("#data-grid").innerHTML = window.DATA_PROJECTS.map((d) => {
       const rel = d.related ? INV.find((i) => i.id === d.related) : null;
       return `<article class="data-card${d.placeholder ? " is-placeholder" : ""}">
-        ${frame(d.image, d.title, "wide")}
+        ${frame(d.image, d.title, "wide", "Chart to be added")}
         <div class="inner">
           <div class="card-meta"><span>${esc(d.type)}</span>${d.placeholder ? '<span class="tag-todo">To be added</span>' : ""}</div>
           <h2 class="h3">${esc(d.title)}</h2>
@@ -221,9 +221,9 @@
             <dt>Data</dt><dd>${esc(d.data.join(" · "))}</dd>
             ${rel ? `<dt>Story</dt><dd><a href="case.html?id=${encodeURIComponent(rel.id)}">${esc(rel.title)}</a></dd>` : ""}
           </dl>
-          ${d.repo ? `<a class="repo" href="${esc(d.repo)}" target="_blank" rel="noopener"><span>${esc(d.repo.replace("https://github.com/", "github / "))}</span><span>↗</span></a>`
+          ${d.repo ? `<a class="repo" href="${esc(d.repo)}" target="_blank" rel="noopener"><span>${esc(d.repo.replace("https://github.com/", "github / ").replace("/tree/main/", " / "))}</span><span>↗</span></a>`
                    : `<span class="repo missing"><span>Repository to be added</span></span>`}
-          ${d.demo ? `<a class="arrow-link" href="${esc(d.demo)}" target="_blank" rel="noopener">Open map / demo</a>` : ""}
+          ${d.demo ? `<a class="arrow-link" href="${esc(d.demo)}" target="_blank" rel="noopener">${esc(d.demoLabel || "Open map / demo")}</a>` : ""}
         </div></article>`;
     }).join("");
   }
