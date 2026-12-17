@@ -569,16 +569,14 @@ window.ABOUT = {
     "Data analysis & mapping",
     "Programming (Python, Git)", // TODO: adjust
     "Documentary storytelling",
-    "Event communications",
   ],
   experience: [
     {
       year: "2025–2026",
-      text: "Communications team, Instituto Prensa y Sociedad (IPYS). Organization and production of the Latin American Investigative Journalism Conference (COLPIN) — Punta Cana 2026 and the previous edition.",
+      text: "Communications team, Instituto Prensa y Sociedad (IPYS). Organization and production of the Latin American Investigative Journalism Conference (COLPIN). Project management with international donors to promote freedom of expression in Peru and Latin America.",
     },
-    { year: "2024–2026", text: "Contributor to El País (América Futura) and Mongabay Latam." },
-    { year: "2022–2025", text: "Investigative reporter and editor, El Foco." }, // TODO: confirm dates and role
-    { year: "2025", text: "Contributor, Hildebrandt en sus trece." },
+    { year: "2024–2026", text: "Contributor to El País (América Futura), Mongabay Latam, Hildebrandt en sus trece and the digital outlet El Foco." },
+    { year: "2022–2024", text: "Editorial coordinator, Hildebrandt en sus trece (political newsweekly)." },
   ],
   recognition: [
     // { year: "2026", text: "Award or grant name — organization" },
