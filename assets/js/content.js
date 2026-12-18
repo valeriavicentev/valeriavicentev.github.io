@@ -591,10 +591,10 @@ window.AUDIOVISUAL = [
     youtubeId: "HrT0cvfi95k",
     poster: "assets/img/huaylillas.jpg",
     url: "https://www.youtube.com/watch?v=HrT0cvfi95k",
-    myWork: "Describe your work on this piece: what you researched, wrote and produced.", // TODO
-    myRoles: ["Research", "Reporting"], // TODO: e.g. "Producer", "Script"
+    myWork: "I researched the story, conducted the interviews, did the fieldwork, and produced and scripted the video report.",
+    myRoles: ["Research", "Interviews", "Fieldwork", "Production", "Script"],
     credits: [
-      { name: "Valeria Vicente Vásquez", role: "Research, reporting" }, // TODO
+      { name: "Valeria Vicente Vásquez", role: "Research, interviews, fieldwork, production, script" },
       { name: "Alessandra Rozas", role: "Camera, photography" }, // TODO: confirm
     ],
   },
