@@ -94,6 +94,7 @@ window.INVESTIGATIONS = [
     links: [
       { label: "Read the story", type: "text", url: "https://es.mongabay.com/2026/12/mujeres-campesinas-peru-crean-herbolario-proteger-plantas-medicinales-amenazadas-mineria/" },
       { label: "Watch the video", type: "video", url: "https://www.youtube.com/watch?v=HrT0cvfi95k" },
+      { label: "Read in English (Mongabay)", type: "text", url: "https://news.mongabay.com/2026/12/peruvian-andes-women-farmers-medicinal-plants-mining/" },
     ],
     caseFile: {
       question:
