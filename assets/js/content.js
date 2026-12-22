@@ -63,9 +63,9 @@ window.INVESTIGATIONS = [
     axis: "extractivism",
     featured: true,
     title:
-      "Peruvian women farmers create an herbarium to protect medicinal plants threatened by mining",
+      "In the Peruvian Andes, women farmers protect medicinal plants from mining",
     dek:
-      "In Huaylillas, a high-Andean conservation site in La Libertad, 71 mining concessions overlap 98% of the protected area. Nine Quechua women answered by documenting 76 plant species.",
+      "In Huaylillas, an area prioritized for conservation in northern Peru’s Andean region, a group of women farmers is building an inventory of medicinal plants, flowers and herbs found in their territory. The initiative aims to preserve the biodiversity of this mountain area, which is threatened by illegal and legal mining.",
     outlet: "Mongabay Latam",
     year: 2026,
     date: "2026-12",
