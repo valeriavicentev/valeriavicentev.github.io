@@ -23,7 +23,7 @@ window.SITE = {
   // Short description under the tagline
   intro:
     "I combine field reporting, data analysis and documentary storytelling to explain complex systems through the people who live them.",
-  email: "valeria.vicentevasquez@gmail.com",
+  email: "vicente.valeriav@gmail.com",
   cv: "", // e.g. "assets/cv-valeria-vicente.pdf"
   socials: [
     { label: "LinkedIn", url: "https://www.linkedin.com/in/valeria-alejandra-vicente-vasquez/" },
